@@ -1,0 +1,156 @@
+[
+  {
+    "step": "planner",
+    "name": "Claude via file handoff (responses authored in a Claude chat session; not a live API call) with rule-based fallback"
+  },
+  {
+    "step": "approval",
+    "round": "round1",
+    "status": "approved",
+    "approver": "auto-approve (demo mode; no human reviewed this)"
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H1",
+    "bonus_pct": 10,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "experiment",
+    "hypothesis": "H1",
+    "design": {
+      "eligible": 3404,
+      "ineligible_removed": 835,
+      "budget_capped": false,
+      "n_in_experiment": 3404,
+      "projected_reward_cost_usd": 9943.0,
+      "n_per_arm_needed_for_expected_lift": 1223,
+      "control_n_actual": 826,
+      "underpowered_for_expected_lift": true
+    },
+    "braze_calls": {
+      "track": 52,
+      "send": 52
+    }
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H2",
+    "bonus_pct": 20,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "experiment",
+    "hypothesis": "H2",
+    "design": {
+      "eligible": 1281,
+      "ineligible_removed": 308,
+      "budget_capped": false,
+      "n_in_experiment": 1281,
+      "projected_reward_cost_usd": 7405.0,
+      "n_per_arm_needed_for_expected_lift": 862,
+      "control_n_actual": 308,
+      "underpowered_for_expected_lift": true
+    },
+    "braze_calls": {
+      "track": 20,
+      "send": 20
+    }
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H3",
+    "bonus_pct": 10,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "experiment",
+    "hypothesis": "H3",
+    "design": {
+      "eligible": 12088,
+      "ineligible_removed": 2785,
+      "budget_capped": false,
+      "n_in_experiment": 12088,
+      "projected_reward_cost_usd": 13155.0,
+      "n_per_arm_needed_for_expected_lift": 2595,
+      "control_n_actual": 2981,
+      "underpowered_for_expected_lift": false
+    },
+    "braze_calls": {
+      "track": 183,
+      "send": 183
+    }
+  },
+  {
+    "step": "approval",
+    "round": "round2",
+    "status": "approved",
+    "approver": "auto-approve (demo mode; no human reviewed this)"
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H5",
+    "bonus_pct": 10,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "experiment",
+    "hypothesis": "H5",
+    "design": {
+      "eligible": 1281,
+      "ineligible_removed": 308,
+      "budget_capped": false,
+      "n_in_experiment": 1281,
+      "projected_reward_cost_usd": 3703.0,
+      "n_per_arm_needed_for_expected_lift": 496,
+      "control_n_actual": 284,
+      "underpowered_for_expected_lift": true
+    },
+    "braze_calls": {
+      "track": 20,
+      "send": 20
+    }
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H6",
+    "bonus_pct": 5,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "copy",
+    "hypothesis": "H6",
+    "bonus_pct": 10,
+    "variants": 3,
+    "passed": 3,
+    "rejected": []
+  },
+  {
+    "step": "experiment",
+    "hypothesis": "H6",
+    "design": {
+      "eligible": 12088,
+      "ineligible_removed": 2785,
+      "budget_capped": false,
+      "n_in_experiment": 12088,
+      "projected_reward_cost_usd": 9866.0,
+      "n_per_arm_needed_for_expected_lift": 14950,
+      "control_n_actual": 2966,
+      "underpowered_for_expected_lift": true
+    },
+    "braze_calls": {
+      "track": 183,
+      "send": 183
+    }
+  }
+]

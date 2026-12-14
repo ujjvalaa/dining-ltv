@@ -1,0 +1,601 @@
+restaurant_id,city,cuisine,price_tier,popularity,name
+0,Los Angeles,Thai,2,2.7025793413242036,Thai House #0
+1,Austin,Indian,2,9.274005282156468,Indian House #1
+2,Miami,Pizza,4,1.260936784489052,Pizza House #2
+3,Washington DC,Thai,3,1.123093483618242,Thai House #3
+4,Washington DC,Italian,2,1.2725427017815336,Italian House #4
+5,Austin,American,2,1.1854149481355698,American House #5
+6,New York,Seafood,1,1.7245319132355041,Seafood House #6
+7,Miami,Italian,3,3.040888808252161,Italian House #7
+8,Miami,Steakhouse,1,1.0870995162881447,Steakhouse House #8
+9,Chicago,Japanese,1,1.2351746074541814,Japanese House #9
+10,Washington DC,Seafood,3,3.6050560288259264,Seafood House #10
+11,Washington DC,Japanese,3,4.258320409151938,Japanese House #11
+12,Washington DC,Mexican,3,1.9004439698552855,Mexican House #12
+13,Chicago,American,2,1.127503184979561,American House #13
+14,Chicago,Pizza,1,1.183724880530503,Pizza House #14
+15,Los Angeles,Steakhouse,1,1.2746366140050618,Steakhouse House #15
+16,Austin,Seafood,3,1.115836770481731,Seafood House #16
+17,Miami,Pizza,4,1.1045170608543338,Pizza House #17
+18,Los Angeles,Italian,1,1.3447272831273476,Italian House #18
+19,Austin,Mexican,3,1.006270605694359,Mexican House #19
+20,New York,Steakhouse,2,1.109556584566473,Steakhouse House #20
+21,New York,Indian,2,5.310211171607075,Indian House #21
+22,Los Angeles,Thai,2,1.6400565401337701,Thai House #22
+23,New York,Mediterranean,1,1.2198514782816914,Mediterranean House #23
+24,New York,American,2,1.1318373460309448,American House #24
+25,Chicago,Indian,1,1.7274120557320356,Indian House #25
+26,Chicago,Japanese,3,4.191173953631278,Japanese House #26
+27,Austin,Steakhouse,2,1.1050812370714658,Steakhouse House #27
+28,Los Angeles,American,3,1.184248833223446,American House #28
+29,Chicago,Italian,3,5.2171049141756,Italian House #29
+30,Chicago,Italian,2,2.449356097561787,Italian House #30
+31,Washington DC,Thai,2,1.5946238432880948,Thai House #31
+32,New York,Pizza,4,1.0202104629489033,Pizza House #32
+33,New York,Mexican,2,2.6930010115311944,Mexican House #33
+34,Los Angeles,Italian,1,1.5074623682879627,Italian House #34
+35,New York,Japanese,1,1.1893208767594237,Japanese House #35
+36,Washington DC,Italian,4,1.187378604345077,Italian House #36
+37,New York,Thai,2,1.0741392092975184,Thai House #37
+38,Miami,Italian,1,1.2816038254298996,Italian House #38
+39,New York,Mediterranean,2,1.0289975652591554,Mediterranean House #39
+40,Washington DC,Thai,2,1.3812514145402293,Thai House #40
+41,Austin,Mexican,2,1.0588464690477124,Mexican House #41
+42,Chicago,Mexican,4,1.4603360794423441,Mexican House #42
+43,Miami,Mexican,4,1.0535865537303488,Mexican House #43
+44,Los Angeles,Thai,1,1.063707337956726,Thai House #44
+45,Miami,Pizza,1,5.302108417923514,Pizza House #45
+46,New York,Thai,2,1.0134548093429752,Thai House #46
+47,Chicago,Mexican,3,1.2248439238666875,Mexican House #47
+48,Chicago,Thai,2,1.8075414603497602,Thai House #48
+49,Austin,Thai,3,1.9938886544845935,Thai House #49
+50,Washington DC,Steakhouse,2,2.207477914051228,Steakhouse House #50
+51,Los Angeles,Japanese,1,1.4631247467544917,Japanese House #51
+52,New York,American,3,2.238275079541431,American House #52
+53,Chicago,Indian,1,1.3144241579250444,Indian House #53
+54,Washington DC,Seafood,3,1.2577968472525412,Seafood House #54
+55,New York,Japanese,1,1.6373844809900284,Japanese House #55
+56,Miami,Pizza,2,1.6064718703486323,Pizza House #56
+57,Washington DC,Seafood,4,1.0623669340341002,Seafood House #57
+58,Austin,American,2,1.8217304830350995,American House #58
+59,Los Angeles,Italian,1,1.0546651025063776,Italian House #59
+60,Los Angeles,Seafood,2,1.8709199111541088,Seafood House #60
+61,Los Angeles,Seafood,3,2.9307188865084073,Seafood House #61
+62,Los Angeles,Japanese,1,1.212839941280033,Japanese House #62
+63,New York,Indian,2,1.286030543354335,Indian House #63
+64,Chicago,Seafood,1,3.6761039538143283,Seafood House #64
+65,Washington DC,Italian,2,3.533670537292928,Italian House #65
+66,Chicago,Japanese,2,1.8682704889901247,Japanese House #66
+67,New York,Mexican,2,1.1986950857432768,Mexican House #67
+68,Austin,Thai,2,1.5819754059182818,Thai House #68
+69,New York,Thai,3,1.1475752012414733,Thai House #69
+70,Los Angeles,Indian,1,3.0655782908165743,Indian House #70
+71,Washington DC,Mediterranean,4,1.6750531518764618,Mediterranean House #71
+72,Austin,Pizza,4,1.3719453820113348,Pizza House #72
+73,Los Angeles,American,2,1.208795160009739,American House #73
+74,New York,Seafood,2,1.2476555117208556,Seafood House #74
+75,Miami,Mediterranean,3,1.1541595439898535,Mediterranean House #75
+76,Austin,American,2,5.220967330385035,American House #76
+77,Austin,Steakhouse,3,1.4642825490058442,Steakhouse House #77
+78,Los Angeles,Thai,2,1.4724350979328695,Thai House #78
+79,New York,Indian,3,1.1950163110221057,Indian House #79
+80,New York,Pizza,2,3.6448095039194506,Pizza House #80
+81,Austin,Mexican,2,1.0007989899143301,Mexican House #81
+82,Los Angeles,Thai,4,6.919385108218182,Thai House #82
+83,New York,Thai,1,1.246526687923772,Thai House #83
+84,Austin,Pizza,3,1.0847079482796085,Pizza House #84
+85,Los Angeles,Mediterranean,2,1.1499844353055653,Mediterranean House #85
+86,Los Angeles,Mexican,2,1.2817460164430559,Mexican House #86
+87,Washington DC,Thai,2,1.1798528826837444,Thai House #87
+88,Chicago,Japanese,1,1.010016071233888,Japanese House #88
+89,Washington DC,American,2,1.4540494936341397,American House #89
+90,New York,Steakhouse,2,1.2346376553057614,Steakhouse House #90
+91,Austin,Thai,1,1.3354240209632682,Thai House #91
+92,Chicago,Japanese,3,1.316743759743945,Japanese House #92
+93,Chicago,Mediterranean,4,2.6542459903677127,Mediterranean House #93
+94,Washington DC,Japanese,4,1.3841416155632136,Japanese House #94
+95,Miami,American,3,1.1266378018450478,American House #95
+96,New York,Japanese,3,1.2254524326057763,Japanese House #96
+97,Washington DC,Italian,1,1.4637333917331796,Italian House #97
+98,New York,American,4,1.3726956855397783,American House #98
+99,New York,Pizza,1,1.7940708609255136,Pizza House #99
+100,Austin,Seafood,3,1.0503305175355113,Seafood House #100
+101,Los Angeles,Thai,3,2.8657124264418123,Thai House #101
+102,Chicago,Mexican,2,1.9365275928331778,Mexican House #102
+103,Chicago,Mexican,2,1.625850820906567,Mexican House #103
+104,Austin,Pizza,1,2.6410824441046197,Pizza House #104
+105,Washington DC,Thai,2,1.1190281539481401,Thai House #105
+106,Los Angeles,Steakhouse,2,1.4324263859916218,Steakhouse House #106
+107,Los Angeles,Mexican,1,1.2892496771655984,Mexican House #107
+108,Washington DC,Indian,1,1.1999290355060617,Indian House #108
+109,Chicago,Steakhouse,3,1.1992265009289984,Steakhouse House #109
+110,Miami,Italian,4,1.338363798382741,Italian House #110
+111,Austin,Indian,1,1.161460138906707,Indian House #111
+112,New York,Steakhouse,1,1.5632563602797274,Steakhouse House #112
+113,Austin,Steakhouse,2,1.8559223035344745,Steakhouse House #113
+114,New York,American,1,1.9670142610795869,American House #114
+115,Miami,Mexican,1,1.2744567012236967,Mexican House #115
+116,Miami,Mediterranean,2,3.373019800833193,Mediterranean House #116
+117,New York,American,2,2.10340559737525,American House #117
+118,Chicago,Seafood,2,1.8771937871186903,Seafood House #118
+119,Miami,Italian,1,1.0320228448484714,Italian House #119
+120,New York,Indian,3,2.2810629824077004,Indian House #120
+121,Los Angeles,Mexican,2,1.5318716076981285,Mexican House #121
+122,Miami,Mediterranean,2,1.1271622435165998,Mediterranean House #122
+123,Chicago,Mexican,2,1.1651628425839855,Mexican House #123
+124,Los Angeles,Japanese,4,1.1411414544433527,Japanese House #124
+125,Washington DC,Japanese,1,1.0083002202653946,Japanese House #125
+126,New York,Thai,3,4.891853415346524,Thai House #126
+127,Washington DC,Italian,2,1.3538681200213671,Italian House #127
+128,New York,Thai,3,6.514901646680115,Thai House #128
+129,Washington DC,Steakhouse,2,1.0965809356978493,Steakhouse House #129
+130,Austin,Steakhouse,2,2.4182992606294302,Steakhouse House #130
+131,Los Angeles,Mexican,3,2.7487546826715166,Mexican House #131
+132,Washington DC,American,3,1.062789693759354,American House #132
+133,Washington DC,Thai,1,1.7659898874863438,Thai House #133
+134,Austin,Indian,1,1.2206132995087007,Indian House #134
+135,Chicago,Pizza,4,1.1147405047126744,Pizza House #135
+136,Austin,Mediterranean,1,1.2387116637849682,Mediterranean House #136
+137,Chicago,Mexican,2,1.2402270374011215,Mexican House #137
+138,Chicago,Italian,4,1.2081712648520286,Italian House #138
+139,Austin,Seafood,1,4.452945212205426,Seafood House #139
+140,Miami,Seafood,1,2.9593758181108614,Seafood House #140
+141,Los Angeles,Seafood,1,19.77477146610051,Seafood House #141
+142,Chicago,Seafood,1,1.1360160955874326,Seafood House #142
+143,Austin,Italian,2,1.7969873617973806,Italian House #143
+144,Chicago,American,2,1.2768188654703865,American House #144
+145,Austin,Japanese,2,2.2992989922394753,Japanese House #145
+146,New York,Indian,1,1.1998337233049359,Indian House #146
+147,Chicago,Indian,3,1.4443469444659995,Indian House #147
+148,Chicago,Indian,3,1.5159648501959195,Indian House #148
+149,Austin,Steakhouse,2,1.5385125074385537,Steakhouse House #149
+150,Washington DC,Indian,1,1.3994008271201475,Indian House #150
+151,Miami,Indian,2,2.0520119443642235,Indian House #151
+152,Los Angeles,American,2,1.7139673308622443,American House #152
+153,Los Angeles,Italian,2,1.5888397580723708,Italian House #153
+154,Los Angeles,Indian,3,1.1470213967663345,Indian House #154
+155,Austin,Seafood,2,1.796999280230243,Seafood House #155
+156,Washington DC,Steakhouse,2,1.5234619167816223,Steakhouse House #156
+157,Chicago,Indian,1,1.6499605228375371,Indian House #157
+158,New York,Pizza,2,1.0115647494627449,Pizza House #158
+159,New York,Indian,3,1.7045463568997623,Indian House #159
+160,New York,Italian,3,1.5699967478953873,Italian House #160
+161,Austin,Italian,2,1.0035516912931846,Italian House #161
+162,Miami,Steakhouse,4,1.6496702424211327,Steakhouse House #162
+163,New York,Seafood,3,1.2687423797597819,Seafood House #163
+164,Los Angeles,Mexican,2,1.424975581135007,Mexican House #164
+165,Chicago,American,2,1.2106799962992443,American House #165
+166,Los Angeles,Seafood,3,1.0188508067255468,Seafood House #166
+167,Los Angeles,Thai,1,3.5304936054237825,Thai House #167
+168,Washington DC,Thai,2,2.098305361562603,Thai House #168
+169,Austin,Italian,3,1.1514099227409567,Italian House #169
+170,Chicago,American,2,1.1736615450791428,American House #170
+171,Los Angeles,Mexican,3,1.1024100748549261,Mexican House #171
+172,Los Angeles,Mexican,2,1.2092559171406472,Mexican House #172
+173,New York,Indian,2,2.248513340977132,Indian House #173
+174,New York,Steakhouse,2,9.166497084049768,Steakhouse House #174
+175,Chicago,Steakhouse,4,8.025873979694055,Steakhouse House #175
+176,Miami,Pizza,2,2.8542172714433027,Pizza House #176
+177,Miami,Steakhouse,3,1.0028421046556508,Steakhouse House #177
+178,Los Angeles,Thai,2,1.0647864292078513,Thai House #178
+179,New York,Pizza,4,1.6513365768912052,Pizza House #179
+180,Austin,Pizza,4,1.2065985565859167,Pizza House #180
+181,Miami,American,1,1.9927970439768405,American House #181
+182,Austin,Steakhouse,4,1.8857073999786573,Steakhouse House #182
+183,Chicago,Italian,2,8.8294062804927,Italian House #183
+184,Austin,Thai,1,1.0444164531499802,Thai House #184
+185,New York,American,2,1.0832263650151375,American House #185
+186,New York,Italian,1,1.212465135711441,Italian House #186
+187,New York,Japanese,2,3.607641738465296,Japanese House #187
+188,Washington DC,Japanese,1,1.0955368079194836,Japanese House #188
+189,Washington DC,Italian,2,1.3471191258533337,Italian House #189
+190,New York,Italian,2,1.2641731143929809,Italian House #190
+191,Los Angeles,Seafood,2,1.1844315892037434,Seafood House #191
+192,New York,Mexican,3,1.4967656703071537,Mexican House #192
+193,Los Angeles,Pizza,4,1.0908898543613696,Pizza House #193
+194,New York,Seafood,2,1.3046237923818074,Seafood House #194
+195,Los Angeles,Seafood,2,1.0173548520426006,Seafood House #195
+196,New York,Seafood,1,1.2864035570781835,Seafood House #196
+197,Washington DC,Mediterranean,2,1.1405706940894853,Mediterranean House #197
+198,Austin,Thai,4,1.6191315879742088,Thai House #198
+199,Chicago,American,1,1.7961936407930144,American House #199
+200,Miami,Mediterranean,3,1.1010454257782327,Mediterranean House #200
+201,Los Angeles,Seafood,3,1.0187960509736367,Seafood House #201
+202,Los Angeles,Mediterranean,2,1.2557890773132403,Mediterranean House #202
+203,New York,Thai,3,1.3227707854564041,Thai House #203
+204,Los Angeles,Thai,2,1.967440636440916,Thai House #204
+205,New York,Seafood,3,1.3780540242455925,Seafood House #205
+206,Miami,Italian,1,1.5075130406931705,Italian House #206
+207,Austin,Indian,1,1.2097398107340767,Indian House #207
+208,Miami,Pizza,3,1.2278474423772288,Pizza House #208
+209,New York,Seafood,2,3.3531723753928198,Seafood House #209
+210,Washington DC,Steakhouse,1,1.6313182471197138,Steakhouse House #210
+211,Washington DC,Japanese,2,1.1178944816246308,Japanese House #211
+212,New York,Steakhouse,2,1.237368703526096,Steakhouse House #212
+213,Los Angeles,Seafood,2,1.2559993006165573,Seafood House #213
+214,Miami,Thai,3,1.1146755419087446,Thai House #214
+215,Washington DC,Steakhouse,3,2.1567318338989403,Steakhouse House #215
+216,Miami,Japanese,1,1.0453095838410105,Japanese House #216
+217,Miami,Japanese,2,1.254374549432233,Japanese House #217
+218,New York,Seafood,4,1.2518204935954458,Seafood House #218
+219,Miami,Mediterranean,2,2.5073012911873067,Mediterranean House #219
+220,Austin,Indian,3,1.3274080278392328,Indian House #220
+221,New York,Indian,1,1.132246005017419,Indian House #221
+222,Los Angeles,Seafood,3,1.7191509253218271,Seafood House #222
+223,Los Angeles,Japanese,2,2.797318063927544,Japanese House #223
+224,Los Angeles,Indian,3,1.3877988118325102,Indian House #224
+225,New York,Seafood,3,1.3923110194955497,Seafood House #225
+226,Los Angeles,Indian,3,1.0733837415119862,Indian House #226
+227,Los Angeles,Thai,1,1.3585216982692905,Thai House #227
+228,Miami,American,3,1.7674368910964677,American House #228
+229,Miami,Steakhouse,1,1.0222934282818603,Steakhouse House #229
+230,Washington DC,Steakhouse,2,1.5196919252158418,Steakhouse House #230
+231,Los Angeles,Mexican,2,1.4087444372202986,Mexican House #231
+232,Miami,Thai,2,2.43851236629449,Thai House #232
+233,Austin,American,2,1.2969049633429388,American House #233
+234,New York,Mediterranean,4,1.769812999595159,Mediterranean House #234
+235,New York,Seafood,1,1.0913788981331969,Seafood House #235
+236,Los Angeles,Steakhouse,1,1.3243379881355049,Steakhouse House #236
+237,New York,Mediterranean,2,1.022368795272177,Mediterranean House #237
+238,Los Angeles,Japanese,3,1.0471395301910043,Japanese House #238
+239,Austin,Seafood,2,1.566726830804335,Seafood House #239
+240,Washington DC,Japanese,2,8.975588519511545,Japanese House #240
+241,Washington DC,Japanese,3,1.3787641339763816,Japanese House #241
+242,Chicago,Indian,3,1.548494628454752,Indian House #242
+243,Los Angeles,Indian,2,1.1864499040935308,Indian House #243
+244,New York,Mediterranean,1,1.0572069655436789,Mediterranean House #244
+245,Chicago,Pizza,2,1.0145290438118577,Pizza House #245
+246,New York,Mediterranean,3,2.217137621367903,Mediterranean House #246
+247,Los Angeles,Japanese,2,1.0185099641007522,Japanese House #247
+248,Miami,American,1,1.5894378056821004,American House #248
+249,Washington DC,Mexican,2,1.5145647372156732,Mexican House #249
+250,Washington DC,Thai,2,1.0068182645406276,Thai House #250
+251,Chicago,Japanese,2,4.633019850204088,Japanese House #251
+252,New York,Mediterranean,2,1.1153668191660642,Mediterranean House #252
+253,Washington DC,Indian,4,1.5259565677170488,Indian House #253
+254,Washington DC,Japanese,2,1.1591456250749437,Japanese House #254
+255,Chicago,Pizza,2,1.584172979151896,Pizza House #255
+256,New York,Thai,2,1.0832125448410337,Thai House #256
+257,Miami,Italian,3,4.352197491062062,Italian House #257
+258,Los Angeles,Seafood,3,1.3471095866492058,Seafood House #258
+259,Washington DC,American,2,1.3448194912091336,American House #259
+260,New York,Mediterranean,3,1.413076592093903,Mediterranean House #260
+261,Miami,Japanese,2,1.4688371999261554,Japanese House #261
+262,New York,Steakhouse,4,1.2708375319829308,Steakhouse House #262
+263,New York,Steakhouse,2,32.007117585577745,Steakhouse House #263
+264,New York,Steakhouse,1,1.331403456953728,Steakhouse House #264
+265,New York,Pizza,3,1.1335298396932005,Pizza House #265
+266,Austin,Pizza,2,1.0510256672985059,Pizza House #266
+267,Washington DC,Italian,3,4.050921668555946,Italian House #267
+268,Washington DC,Thai,2,6.57645578425322,Thai House #268
+269,Miami,Japanese,2,1.1040484633340462,Japanese House #269
+270,Los Angeles,Japanese,1,1.4169660381254352,Japanese House #270
+271,New York,Steakhouse,3,1.6940574232496195,Steakhouse House #271
+272,Chicago,Pizza,1,2.5494793134394214,Pizza House #272
+273,Austin,Seafood,4,1.3792434337335666,Seafood House #273
+274,Washington DC,Seafood,3,1.2604269514741242,Seafood House #274
+275,Los Angeles,Thai,2,1.0470316612777002,Thai House #275
+276,New York,Steakhouse,1,2.329859050176118,Steakhouse House #276
+277,Los Angeles,Steakhouse,3,3.240237260011449,Steakhouse House #277
+278,Miami,Mediterranean,2,1.0341771483534763,Mediterranean House #278
+279,Miami,Japanese,1,1.6575836528620957,Japanese House #279
+280,Los Angeles,Indian,2,2.750027820312477,Indian House #280
+281,Washington DC,American,1,1.0061925516819836,American House #281
+282,New York,Seafood,2,1.1287363480480967,Seafood House #282
+283,Chicago,Pizza,2,3.423630676288317,Pizza House #283
+284,Miami,Thai,4,1.1023795180686344,Thai House #284
+285,New York,Thai,3,2.2767826519005196,Thai House #285
+286,Washington DC,Indian,1,7.513360993535471,Indian House #286
+287,Chicago,Japanese,2,1.0408005045277788,Japanese House #287
+288,Miami,Steakhouse,2,2.59837230660911,Steakhouse House #288
+289,Austin,Indian,4,3.0160359185663914,Indian House #289
+290,New York,Mexican,1,2.238860606189979,Mexican House #290
+291,New York,American,2,1.3636323344478227,American House #291
+292,Miami,Indian,4,1.8686583543711077,Indian House #292
+293,Los Angeles,Thai,2,1.1831189815504617,Thai House #293
+294,Los Angeles,Mexican,2,1.386551673491169,Mexican House #294
+295,Austin,Italian,2,1.0758115312402974,Italian House #295
+296,Austin,Steakhouse,2,3.745916738316345,Steakhouse House #296
+297,Miami,Indian,4,1.1191296426130604,Indian House #297
+298,Miami,Seafood,1,1.2118545569594605,Seafood House #298
+299,Chicago,Japanese,1,1.8740769234711918,Japanese House #299
+300,Los Angeles,Steakhouse,1,3.12220759822383,Steakhouse House #300
+301,New York,Steakhouse,3,1.5528909769920798,Steakhouse House #301
+302,Miami,Mediterranean,2,1.045337726281841,Mediterranean House #302
+303,Miami,Mediterranean,4,1.5979494617119736,Mediterranean House #303
+304,Los Angeles,Mexican,3,1.668200298847132,Mexican House #304
+305,Chicago,Seafood,4,1.4736614425873347,Seafood House #305
+306,Washington DC,Steakhouse,2,1.4587720073657717,Steakhouse House #306
+307,Chicago,Japanese,1,1.2046716399355057,Japanese House #307
+308,New York,Steakhouse,2,9.893648767643004,Steakhouse House #308
+309,Miami,Japanese,4,1.3986672707673946,Japanese House #309
+310,Chicago,Japanese,3,2.891484695294888,Japanese House #310
+311,Chicago,Mexican,1,1.3742192139999676,Mexican House #311
+312,Chicago,Pizza,3,4.530934379184903,Pizza House #312
+313,Los Angeles,Italian,4,3.270784519481192,Italian House #313
+314,Chicago,Indian,4,6.029383352811383,Indian House #314
+315,Miami,Mexican,3,1.4384376502893859,Mexican House #315
+316,Austin,Pizza,3,1.1159306627680827,Pizza House #316
+317,Chicago,Japanese,3,1.3740740023978684,Japanese House #317
+318,New York,Mediterranean,2,1.1941717171803492,Mediterranean House #318
+319,Miami,Steakhouse,1,1.044190259381884,Steakhouse House #319
+320,Austin,Mexican,3,1.7634522689106444,Mexican House #320
+321,New York,American,1,1.307016297795028,American House #321
+322,Los Angeles,Steakhouse,2,1.2548861037034134,Steakhouse House #322
+323,Miami,Seafood,4,1.0314825182342744,Seafood House #323
+324,Austin,Thai,2,3.4791125282539026,Thai House #324
+325,New York,Mexican,2,1.0598521753549197,Mexican House #325
+326,New York,American,4,1.4675673201033352,American House #326
+327,Austin,Italian,2,3.0622842893094493,Italian House #327
+328,New York,Mexican,4,2.248440878842955,Mexican House #328
+329,New York,American,4,1.5110627347045977,American House #329
+330,Los Angeles,Indian,2,1.1084871584258855,Indian House #330
+331,Chicago,Thai,2,1.5352488200484111,Thai House #331
+332,Miami,Thai,1,5.252022337500698,Thai House #332
+333,New York,Mexican,4,1.3823056363462078,Mexican House #333
+334,Austin,Mexican,1,1.3855981310746799,Mexican House #334
+335,New York,Steakhouse,1,1.7577058684214066,Steakhouse House #335
+336,Miami,Steakhouse,3,1.139987436090233,Steakhouse House #336
+337,New York,Thai,2,1.693440494350686,Thai House #337
+338,Chicago,Indian,3,1.7884944244171628,Indian House #338
+339,New York,Steakhouse,3,1.7324677312235246,Steakhouse House #339
+340,Washington DC,Mexican,1,1.3274903490503902,Mexican House #340
+341,Washington DC,Indian,1,1.4151448446719754,Indian House #341
+342,Los Angeles,Seafood,2,1.3357956451604611,Seafood House #342
+343,Chicago,Pizza,1,1.2191037343691036,Pizza House #343
+344,New York,American,2,2.528748535428327,American House #344
+345,Austin,American,3,1.0824384925862685,American House #345
+346,Austin,Italian,3,1.0159115806653793,Italian House #346
+347,Austin,Thai,2,1.923287276006525,Thai House #347
+348,Washington DC,Steakhouse,1,2.0671618267038494,Steakhouse House #348
+349,Chicago,Mexican,1,1.0349663109696783,Mexican House #349
+350,Washington DC,Steakhouse,3,1.8599399650716482,Steakhouse House #350
+351,New York,Japanese,1,1.8818267129826816,Japanese House #351
+352,New York,Pizza,2,1.3925086316024022,Pizza House #352
+353,Chicago,Steakhouse,1,4.603071540869095,Steakhouse House #353
+354,New York,American,4,1.4695439372609704,American House #354
+355,New York,Mediterranean,1,1.0546545724153273,Mediterranean House #355
+356,Miami,Thai,2,1.4844344330200818,Thai House #356
+357,Chicago,Pizza,2,1.7401234738946674,Pizza House #357
+358,New York,Mediterranean,3,4.5285478754557005,Mediterranean House #358
+359,Los Angeles,Japanese,4,1.353175405404429,Japanese House #359
+360,Washington DC,Steakhouse,3,1.421769210235154,Steakhouse House #360
+361,Chicago,Thai,2,6.442407566598861,Thai House #361
+362,Washington DC,Indian,1,1.141213010687726,Indian House #362
+363,Chicago,Steakhouse,3,1.8296933091939813,Steakhouse House #363
+364,Los Angeles,Indian,4,1.1343997380371529,Indian House #364
+365,Chicago,Japanese,1,1.0052801766263542,Japanese House #365
+366,Chicago,American,3,1.0342090670662623,American House #366
+367,Miami,Pizza,1,1.2042347228383823,Pizza House #367
+368,Austin,Japanese,2,1.06513847632678,Japanese House #368
+369,New York,Mediterranean,2,9.50251177335128,Mediterranean House #369
+370,New York,Mexican,2,1.7515685955703675,Mexican House #370
+371,New York,Japanese,4,1.7399251395591766,Japanese House #371
+372,Austin,Japanese,3,1.1587444689081279,Japanese House #372
+373,Austin,Pizza,2,1.2120691282085267,Pizza House #373
+374,Washington DC,Pizza,3,2.753601439044991,Pizza House #374
+375,Austin,Japanese,2,1.0950719147271357,Japanese House #375
+376,New York,Thai,2,1.6967366137275888,Thai House #376
+377,Chicago,Italian,2,1.9765992264279308,Italian House #377
+378,Chicago,Indian,2,1.3342502907317177,Indian House #378
+379,Austin,American,2,2.4769876746623902,American House #379
+380,New York,Italian,1,1.2904719085040566,Italian House #380
+381,Washington DC,Pizza,1,1.3339871708092124,Pizza House #381
+382,Los Angeles,Pizza,2,1.1806947811121318,Pizza House #382
+383,New York,Italian,2,1.0593650535656933,Italian House #383
+384,Washington DC,American,3,2.6821967446773414,American House #384
+385,Chicago,Pizza,3,1.9553510230132827,Pizza House #385
+386,Austin,American,2,1.749511503321299,American House #386
+387,Miami,Mediterranean,2,1.3157979740354249,Mediterranean House #387
+388,Miami,Indian,4,3.7238156814051417,Indian House #388
+389,Miami,Italian,2,1.6354349042625371,Italian House #389
+390,Los Angeles,Steakhouse,2,5.5329336597525804,Steakhouse House #390
+391,Miami,Seafood,2,1.0969392929172603,Seafood House #391
+392,Los Angeles,Pizza,3,1.2168743418971246,Pizza House #392
+393,Miami,Steakhouse,4,1.7015111911636607,Steakhouse House #393
+394,Washington DC,Indian,1,2.0672258363122564,Indian House #394
+395,New York,Seafood,4,1.3376676972451575,Seafood House #395
+396,Miami,Steakhouse,3,1.1833820121897305,Steakhouse House #396
+397,New York,Thai,3,1.4680752744008987,Thai House #397
+398,Austin,Indian,2,1.3819495828352373,Indian House #398
+399,Los Angeles,Mediterranean,3,1.5623647295808296,Mediterranean House #399
+400,Washington DC,Mediterranean,2,3.9288682290488097,Mediterranean House #400
+401,Austin,Pizza,3,1.1015124558677272,Pizza House #401
+402,New York,Mediterranean,2,1.1950412455130344,Mediterranean House #402
+403,Chicago,Japanese,2,3.099579411789695,Japanese House #403
+404,New York,Pizza,3,1.0348447953523265,Pizza House #404
+405,Austin,Indian,1,2.128945939903233,Indian House #405
+406,Los Angeles,American,1,1.4008152153198297,American House #406
+407,Miami,Steakhouse,3,1.3172186460139446,Steakhouse House #407
+408,Washington DC,Mediterranean,3,1.373463844062146,Mediterranean House #408
+409,Miami,Thai,3,1.4731329418401093,Thai House #409
+410,Los Angeles,Thai,2,1.0916425376946928,Thai House #410
+411,Los Angeles,Indian,3,1.0083058617399678,Indian House #411
+412,Austin,Italian,1,1.112592019510014,Italian House #412
+413,Chicago,Pizza,3,1.7713887814091391,Pizza House #413
+414,Chicago,Steakhouse,2,1.2147278582440622,Steakhouse House #414
+415,Los Angeles,Mexican,2,1.2937144390041104,Mexican House #415
+416,Miami,Mexican,2,3.677104664379925,Mexican House #416
+417,Washington DC,Steakhouse,1,1.2542040664316365,Steakhouse House #417
+418,Los Angeles,American,3,1.2379069864262509,American House #418
+419,New York,Pizza,2,1.1390715592437142,Pizza House #419
+420,Los Angeles,Steakhouse,3,1.5670736667442022,Steakhouse House #420
+421,Miami,Pizza,2,1.4077316170117724,Pizza House #421
+422,New York,Mediterranean,1,2.0395014409366654,Mediterranean House #422
+423,Los Angeles,American,2,1.6233476566213554,American House #423
+424,New York,Steakhouse,2,1.476941776066157,Steakhouse House #424
+425,Austin,Pizza,4,1.1306015757100936,Pizza House #425
+426,Chicago,Mediterranean,3,2.4948827396022626,Mediterranean House #426
+427,Chicago,Steakhouse,1,2.447250579859162,Steakhouse House #427
+428,Los Angeles,Thai,3,2.4138033962493055,Thai House #428
+429,Chicago,American,2,1.7033331918987145,American House #429
+430,Miami,Mexican,3,1.9568437517085568,Mexican House #430
+431,New York,Thai,2,1.0595902444254386,Thai House #431
+432,Los Angeles,Italian,2,1.1339186340590002,Italian House #432
+433,Los Angeles,Steakhouse,2,2.338124996466279,Steakhouse House #433
+434,Austin,Steakhouse,2,1.246542043900807,Steakhouse House #434
+435,New York,Steakhouse,3,1.4516668642996777,Steakhouse House #435
+436,Chicago,Mexican,2,2.0927533453952174,Mexican House #436
+437,Los Angeles,American,3,1.0425203849568354,American House #437
+438,Los Angeles,Japanese,2,1.7456079226130674,Japanese House #438
+439,New York,Steakhouse,3,3.554189587433301,Steakhouse House #439
+440,Los Angeles,Thai,2,1.0357189004325438,Thai House #440
+441,Washington DC,Japanese,2,1.6757234314871088,Japanese House #441
+442,New York,Japanese,2,1.481527860003058,Japanese House #442
+443,Austin,Italian,2,1.5880448847760054,Italian House #443
+444,New York,Indian,1,3.7267318704134724,Indian House #444
+445,Chicago,Thai,2,1.776227729152374,Thai House #445
+446,Miami,Italian,1,1.100614978143464,Italian House #446
+447,Los Angeles,Seafood,2,1.6973049553268698,Seafood House #447
+448,Los Angeles,Steakhouse,1,1.3184852937542049,Steakhouse House #448
+449,Miami,Mediterranean,3,1.7354253512694504,Mediterranean House #449
+450,Chicago,American,3,1.0605475696132747,American House #450
+451,Los Angeles,Indian,2,1.0572969742154994,Indian House #451
+452,Miami,Seafood,1,1.1472510747077285,Seafood House #452
+453,Los Angeles,Mexican,2,1.037919815618692,Mexican House #453
+454,Los Angeles,Seafood,1,2.090212495780057,Seafood House #454
+455,Chicago,Mexican,3,1.3458322781033247,Mexican House #455
+456,Los Angeles,Seafood,1,4.4155005706451735,Seafood House #456
+457,Chicago,Mexican,2,2.0907569551740157,Mexican House #457
+458,Miami,Steakhouse,2,1.6508724142004898,Steakhouse House #458
+459,Chicago,American,1,3.9490720689448042,American House #459
+460,Chicago,Seafood,2,3.052963309274019,Seafood House #460
+461,Miami,Thai,2,1.6570114090266557,Thai House #461
+462,Chicago,Mediterranean,3,1.7233800039252491,Mediterranean House #462
+463,Washington DC,American,4,2.683954096400339,American House #463
+464,Miami,Steakhouse,2,1.3903596758473842,Steakhouse House #464
+465,Chicago,American,3,4.781386348241631,American House #465
+466,Miami,American,1,6.2937807318013625,American House #466
+467,Miami,Mediterranean,2,1.9057263063429812,Mediterranean House #467
+468,Chicago,Thai,2,5.3645698766392815,Thai House #468
+469,Los Angeles,Japanese,2,1.0337725169511567,Japanese House #469
+470,New York,Mexican,3,2.645261468513719,Mexican House #470
+471,Chicago,Japanese,3,1.0365705419733475,Japanese House #471
+472,Miami,Pizza,1,1.60558399050585,Pizza House #472
+473,Los Angeles,Mediterranean,2,1.0375107799467245,Mediterranean House #473
+474,Los Angeles,Japanese,3,1.2781613056941363,Japanese House #474
+475,Los Angeles,Thai,4,1.8450290697176726,Thai House #475
+476,Los Angeles,American,2,1.023738023894042,American House #476
+477,Los Angeles,Mexican,3,1.7356189381039036,Mexican House #477
+478,Chicago,Steakhouse,4,2.125636741632019,Steakhouse House #478
+479,New York,Mediterranean,3,1.8394993342084156,Mediterranean House #479
+480,Washington DC,Mediterranean,2,3.255561657017566,Mediterranean House #480
+481,Washington DC,Italian,1,1.1874203493214492,Italian House #481
+482,Chicago,Thai,2,1.2207883008693168,Thai House #482
+483,Austin,Steakhouse,2,2.2150019331718243,Steakhouse House #483
+484,Washington DC,Pizza,4,1.1464821267600358,Pizza House #484
+485,Chicago,Seafood,2,1.0252217333922238,Seafood House #485
+486,Washington DC,Pizza,2,1.447452118854534,Pizza House #486
+487,Los Angeles,Mexican,1,1.0958664595773608,Mexican House #487
+488,Austin,Mediterranean,3,1.419801143503717,Mediterranean House #488
+489,Austin,American,2,1.6915930248366209,American House #489
+490,Washington DC,Indian,3,1.2218700211935014,Indian House #490
+491,Washington DC,Mediterranean,1,1.9931081669771928,Mediterranean House #491
+492,Austin,Thai,3,1.3797839462315218,Thai House #492
+493,Chicago,Seafood,3,1.1913998289941736,Seafood House #493
+494,Los Angeles,Thai,2,1.1501037866138493,Thai House #494
+495,New York,Japanese,1,1.0714743340499828,Japanese House #495
+496,Miami,Mexican,2,1.1180070679052068,Mexican House #496
+497,Washington DC,Thai,3,1.8947932594685026,Thai House #497
+498,Chicago,Japanese,1,1.535249270706443,Japanese House #498
+499,New York,Italian,1,1.5768802618440754,Italian House #499
+500,Chicago,Seafood,2,1.0463410147812091,Seafood House #500
+501,Miami,Pizza,1,2.9400053395530934,Pizza House #501
+502,Miami,American,3,1.386080694220809,American House #502
+503,Chicago,Mexican,3,11.017251923562263,Mexican House #503
+504,Miami,Thai,4,1.4459032477664289,Thai House #504
+505,Chicago,Mexican,3,1.124735000571774,Mexican House #505
+506,Washington DC,Thai,2,1.4239748425801402,Thai House #506
+507,Chicago,Mexican,1,1.3869684945960774,Mexican House #507
+508,New York,Japanese,3,1.920802257972006,Japanese House #508
+509,Washington DC,Pizza,3,1.0366589708296492,Pizza House #509
+510,Los Angeles,Seafood,3,1.1708483154573364,Seafood House #510
+511,Miami,Mexican,3,1.401449864265614,Mexican House #511
+512,New York,Steakhouse,3,1.1535374590947245,Steakhouse House #512
+513,Miami,Mediterranean,2,1.166026328680806,Mediterranean House #513
+514,Miami,Italian,3,1.760918602262115,Italian House #514
+515,Chicago,Pizza,2,1.5740499514689823,Pizza House #515
+516,New York,Steakhouse,2,1.1175891766732704,Steakhouse House #516
+517,Los Angeles,Pizza,2,1.035579451376499,Pizza House #517
+518,Washington DC,Thai,1,1.0119617583127327,Thai House #518
+519,Los Angeles,Italian,2,3.5558711676447907,Italian House #519
+520,Washington DC,Indian,2,1.3235098573758242,Indian House #520
+521,Los Angeles,Seafood,2,1.1750783526404462,Seafood House #521
+522,Washington DC,Indian,3,1.1597346421288703,Indian House #522
+523,Chicago,Mediterranean,3,1.174369655097206,Mediterranean House #523
+524,Chicago,Mexican,3,1.4987759850077977,Mexican House #524
+525,Los Angeles,Thai,4,1.0258088778804704,Thai House #525
+526,New York,Mexican,1,2.607727957051752,Mexican House #526
+527,Austin,American,2,1.6347545674455501,American House #527
+528,Washington DC,Seafood,1,1.928757024145157,Seafood House #528
+529,Washington DC,American,2,1.6888383982143313,American House #529
+530,Washington DC,Pizza,4,1.529372053285891,Pizza House #530
+531,New York,Italian,1,1.1822112325386305,Italian House #531
+532,Chicago,American,3,2.9069530543776114,American House #532
+533,Miami,Italian,3,1.0043173044538682,Italian House #533
+534,Los Angeles,Thai,2,2.2391595610602284,Thai House #534
+535,New York,Seafood,3,1.5876937355276683,Seafood House #535
+536,New York,Japanese,2,1.003682735715116,Japanese House #536
+537,Washington DC,Italian,2,1.0910512963107435,Italian House #537
+538,Miami,Thai,2,3.068831858207264,Thai House #538
+539,Chicago,Mexican,1,2.014814846287491,Mexican House #539
+540,Austin,Indian,2,1.299294259345534,Indian House #540
+541,Los Angeles,American,2,2.9422519409649097,American House #541
+542,Los Angeles,Seafood,4,1.6012332477250406,Seafood House #542
+543,Miami,Italian,2,2.075441393722413,Italian House #543
+544,Miami,Seafood,1,1.0266201394170689,Seafood House #544
+545,Washington DC,Italian,4,2.804136902171945,Italian House #545
+546,Washington DC,Mexican,1,1.1490850225118725,Mexican House #546
+547,Chicago,Pizza,4,1.2318670395626294,Pizza House #547
+548,Chicago,Pizza,3,1.7456814773246914,Pizza House #548
+549,New York,Steakhouse,2,1.2715864946760171,Steakhouse House #549
+550,Chicago,Pizza,2,1.4389317104632284,Pizza House #550
+551,Los Angeles,Mexican,1,1.742014379284415,Mexican House #551
+552,New York,Seafood,1,2.3888550865889098,Seafood House #552
+553,New York,Thai,1,1.2212735602222582,Thai House #553
+554,New York,Indian,2,1.7243566830058739,Indian House #554
+555,Washington DC,Italian,2,1.1453495221440229,Italian House #555
+556,Austin,Seafood,4,1.5790083554771766,Seafood House #556
+557,New York,Mexican,2,1.1666925355989677,Mexican House #557
+558,New York,American,4,1.1621135820223343,American House #558
+559,New York,Pizza,3,1.159988927594749,Pizza House #559
+560,Chicago,Mediterranean,1,1.0347827557840175,Mediterranean House #560
+561,New York,Indian,2,1.2559369475139115,Indian House #561
+562,Chicago,Japanese,1,1.2261831646264247,Japanese House #562
+563,New York,Mediterranean,1,1.1546422234740468,Mediterranean House #563
+564,Washington DC,Pizza,4,1.5510369878060537,Pizza House #564
+565,Miami,Italian,2,1.2569670483243196,Italian House #565
+566,New York,Indian,1,1.4446971603479906,Indian House #566
+567,Los Angeles,American,1,1.005544613829648,American House #567
+568,Chicago,Steakhouse,3,3.150003636176355,Steakhouse House #568
+569,Chicago,Italian,2,6.095394699053308,Italian House #569
+570,Miami,Indian,1,1.8937635964897388,Indian House #570
+571,New York,Mexican,3,3.4056707135580986,Mexican House #571
+572,Austin,Pizza,2,1.1996413201366334,Pizza House #572
+573,Austin,Italian,3,1.1757977436476947,Italian House #573
+574,Los Angeles,Japanese,2,2.586252124490141,Japanese House #574
+575,New York,Japanese,2,6.148619335076399,Japanese House #575
+576,Los Angeles,Mediterranean,2,1.1134007071726653,Mediterranean House #576
+577,Los Angeles,Mediterranean,3,1.1795411206249995,Mediterranean House #577
+578,Miami,Mexican,4,1.0164666748566134,Mexican House #578
+579,New York,Japanese,3,7.704625195948249,Japanese House #579
+580,Austin,Mexican,1,1.3474688608943333,Mexican House #580
+581,Austin,Japanese,2,1.0078725943962228,Japanese House #581
+582,New York,Thai,1,2.0054113966786744,Thai House #582
+583,Washington DC,Pizza,1,2.1941660445212845,Pizza House #583
+584,New York,Steakhouse,1,1.0040388425605906,Steakhouse House #584
+585,Miami,American,1,2.241001648995704,American House #585
+586,Austin,Seafood,4,1.1455266948280924,Seafood House #586
+587,Austin,American,3,1.64006865697688,American House #587
+588,Los Angeles,Japanese,3,1.5325136562468442,Japanese House #588
+589,Los Angeles,Italian,3,1.7788791346855473,Italian House #589
+590,Los Angeles,Mediterranean,2,1.5759368869763608,Mediterranean House #590
+591,Los Angeles,Thai,2,1.0237263510825996,Thai House #591
+592,Austin,Seafood,2,1.041850618417139,Seafood House #592
+593,Los Angeles,Mediterranean,2,7.495489852076168,Mediterranean House #593
+594,Washington DC,Japanese,2,1.1966029075083573,Japanese House #594
+595,Chicago,Seafood,3,1.9182390150485715,Seafood House #595
+596,New York,Mediterranean,1,1.4357869181785872,Mediterranean House #596
+597,Los Angeles,Mediterranean,2,1.3391544348954265,Mediterranean House #597
+598,Los Angeles,Italian,2,3.2177203744846294,Italian House #598
+599,Chicago,Japanese,3,2.3197591484840507,Japanese House #599

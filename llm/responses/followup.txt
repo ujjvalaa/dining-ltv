@@ -1,0 +1,14 @@
+{"hypotheses": [
+  {"id": "H5", "segment": "new_one_and_done",
+   "hypothesis": "A 10% second-visit bonus keeps most of the lift that a 20% bonus produced in round 1, which would roughly halve the reward cost per returning diner and push returns above the threshold.",
+   "rationale": "Round 1 (H2, 20% bonus): lift +12.0 points, 95% interval +6.0 to +17.9, so a real effect is very likely. Returns are 1.88 incremental spend per reward dollar against a 2.5 threshold; even the optimistic end (3.07) is only just above it, so at 20% the offer is probably too expensive. What the numbers do not show: how lift changes with depth, because depth was never varied. Power caution: this segment has only about 1,300 eligible users, so splitting it across several arms would leave each arm too small to see anything. I therefore test a single cheaper arm (10%) against a holdout and compare to round 1 only informally, since round 1 and round 2 are not randomized against each other.",
+   "action": {"type": "bonus_rewards", "bonus_pct": 10, "channel_pref": "push"},
+   "primary_metric": "visit_rate_30d", "expected_lift_abs": 0.08, "primary_angle": "discovery", "arms": [10],
+   "kill_criteria": "Stop if the 10% arm shows no lift distinguishable from zero. Treat any 10% result as an estimate with a wide interval; this segment cannot support a precise depth comparison."},
+  {"id": "H6", "segment": "dormant_valuable",
+   "hypothesis": "On long-lapsed diners a shallower bonus (5% or 10%) costs far less per visit while the lift is small either way, so the return per reward dollar is better than at deeper offers.",
+   "rationale": "Round 1 (H3, 10% bonus): lift +0.6 points, interval -0.6 to +1.7. This test was well powered (smallest detectable lift about 1.6 points), so it tells us the true effect is almost certainly under 2 points; it does not tell us the effect is zero. Returns are 0.66 per reward dollar with an optimistic end of 2.57, barely clearing 2.5, so this is a cost problem more than a reach problem: most of the bonus is paid to the few who return anyway. Testing 5% and 10% side by side against a holdout shows whether a cheaper offer holds the lift. Two arms means the significance level is adjusted, so I expect only a large difference to register.",
+   "action": {"type": "bonus_rewards", "bonus_pct": 10, "channel_pref": "push"},
+   "primary_metric": "visit_rate_30d", "expected_lift_abs": 0.008, "primary_angle": "reward_forward", "arms": [5, 10],
+   "kill_criteria": "Stop the segment if neither arm's optimistic return reaches the threshold; a lift near zero at this sample size is informative, not a failure of the test."}
+]}

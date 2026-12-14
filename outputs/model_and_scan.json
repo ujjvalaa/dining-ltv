@@ -1,0 +1,60 @@
+{
+  "model": {
+    "train_snapshot": "2026-08-31",
+    "valid_snapshot": "2026-09-30",
+    "horizon_days": 45,
+    "n_train": 56939,
+    "n_valid": 58539,
+    "base_lapse_rate_valid": 0.6318864346845693,
+    "auc_valid": 0.8634249321641966,
+    "auc_recency_only_baseline": 0.8348039526556796,
+    "brier_valid": 0.1417728643986799,
+    "top_decile_lift": 1.5209256271351188,
+    "top_decile_actual_lapse": 0.9610522719508029
+  },
+  "segments": {
+    "other": 32840,
+    "dormant_valuable": 14873,
+    "loyal_active": 6459,
+    "lapsing_regulars": 4239,
+    "new_one_and_done": 1589
+  },
+  "scan": [
+    {
+      "segment": "dormant_valuable",
+      "n": 14873,
+      "avg_lapse_prob": 0.898,
+      "avg_check": 96.7,
+      "median_recency_days": 233,
+      "median_visits_180d": 0.0,
+      "consentable_share": 0.923
+    },
+    {
+      "segment": "lapsing_regulars",
+      "n": 4239,
+      "avg_lapse_prob": 0.6,
+      "avg_check": 97.3,
+      "median_recency_days": 67,
+      "median_visits_180d": 4.0,
+      "consentable_share": 0.92
+    },
+    {
+      "segment": "loyal_active",
+      "n": 6459,
+      "avg_lapse_prob": 0.132,
+      "avg_check": 97.0,
+      "median_recency_days": 8,
+      "median_visits_180d": 12.0,
+      "consentable_share": 0.928
+    },
+    {
+      "segment": "new_one_and_done",
+      "n": 1589,
+      "avg_lapse_prob": 0.597,
+      "avg_check": 95.6,
+      "median_recency_days": 51,
+      "median_visits_180d": 1.0,
+      "consentable_share": 0.917
+    }
+  ]
+}

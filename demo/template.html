@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dining growth copilot</title>
+<meta name="claude:search" content="An interactive demo of a restaurant-rewards growth tool built on synthetic data. A visitor enters a diner's habits to see a drift-risk score, group and suggested offer, runs simulated offer tests against a holdout group, and checks a message against safety rules. Looks like a clean analytics tool with four tabs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout idea: one narrow column app, tabs on top, controls left and results right on wide screens */
+:root{--bg:#f4f6f7;--surface:#ffffff;--ink:#142126;--muted:#5b6b72;--line:#dbe2e5;--accent:#0b7a6f;--accent-soft:#dff2ef;--good:#177245;--good-soft:#dff3e7;--warn:#9a5b00;--warn-soft:#fbefd5;--bad:#b3261e;--bad-soft:#fbe3e0;--display:'Manrope',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1719;--surface:#172226;--ink:#e6eef0;--muted:#93a6ad;--line:#2a3a40;--accent:#3fc2b2;--accent-soft:#16363a;--good:#5fd593;--good-soft:#173826;--warn:#f0b65a;--warn-soft:#3a2d12;--bad:#ff8a80;--bad-soft:#3d1c1a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1719;--surface:#172226;--ink:#e6eef0;--muted:#93a6ad;--line:#2a3a40;--accent:#3fc2b2;--accent-soft:#16363a;--good:#5fd593;--good-soft:#173826;--warn:#f0b65a;--warn-soft:#3a2d12;--bad:#ff8a80;--bad-soft:#3d1c1a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--body)}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.wrap{max-width:1040px;margin:0 auto;padding:20px 16px 48px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<style>
+header h1{font-size:26px;font-weight:800;letter-spacing:-.01em}
+header p{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.tabs{display:flex;gap:4px;margin:20px 0 16px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{appearance:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:600 14px var(--body);padding:10px 14px;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs button:focus-visible,.chip:focus-visible,button.primary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel[hidden]{display:none}
+.grid2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.card h2{font-size:16px;margin-bottom:10px}
+.lead{color:var(--muted);margin:0 0 14px;max-width:70ch}
+label{display:block;font-weight:600;font-size:13px;margin:12px 0 4px}
+label small{font-weight:400;color:var(--muted)}
+input[type=number],input[type=text],select,textarea{width:100%;font:400 15px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+textarea{min-height:84px;resize:vertical}
+input[type=range]{accent-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{appearance:none;font:500 13px var(--body);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+button.primary{appearance:none;font:600 14px var(--body);background:var(--accent);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) button.primary{color:#06201d}}
+:root[data-theme="dark"] button.primary{color:#06201d}
+button.primary:disabled{opacity:.5;cursor:not-allowed}
+button.ghost{appearance:none;font:600 13px var(--body);background:none;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:8px 12px;cursor:pointer}
+.pill{display:inline-block;font:600 12px var(--body);padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--ink)}
+.pill.good{background:var(--good-soft);color:var(--good)}.pill.warn{background:var(--warn-soft);color:var(--warn)}.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.big{font:800 40px var(--display);letter-spacing:-.02em}
+.meter{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:6px 0 2px}
+.meter>i{display:block;height:100%;background:var(--accent);border-radius:5px 0 0 5px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:10px 0;font-size:14px}
+.kv dt{color:var(--muted)}.kv dd{margin:0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.msg{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;background:var(--bg)}
+.msg b{display:block;font-size:14px}.msg span{font-size:14px}.msg em{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:4px}
+ul.checks{list-style:none;margin:8px 0 0;padding:0}
+ul.checks li{display:flex;gap:8px;align-items:flex-start;padding:5px 0;font-size:14px;border-top:1px solid var(--line)}
+ul.checks li:first-child{border-top:0}
+.tag{font:600 11px var(--mono);padding:2px 6px;border-radius:4px;flex:none;margin-top:2px}
+.tag.ok{background:var(--good-soft);color:var(--good)}.tag.no{background:var(--bad-soft);color:var(--bad)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.cards .card h3{font-size:16px;margin-bottom:2px}
+.cards .sub{color:var(--muted);font-size:13px;margin-bottom:8px}
+.cards p{margin:8px 0 0;font-size:14px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.dots{display:flex;gap:8px;margin:10px 0 0;align-items:center;flex-wrap:wrap}
+.dot{appearance:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:var(--bg);font:600 12px var(--mono);color:var(--ink);cursor:pointer}
+.dot[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.dot.sig{box-shadow:inset 0 0 0 3px var(--good-soft)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}
+.row>*{flex:1 1 140px}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);max-width:80ch}
+svg text{fill:var(--ink);font:12px var(--mono)}svg .m{fill:var(--muted)}
+</style>
+<header>
+  <h1>Dining growth copilot</h1>
+  <p>A prototype of an AI-assisted growth loop for a restaurant-rewards app. Find diners who are drifting away, suggest a win-back offer, test it against a holdout group, and check every message against safety rules. All data is synthetic.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" id="t-diner" aria-selected="true" aria-controls="p-diner" data-tab="diner">Meet a diner</button>
+  <button role="tab" id="t-groups" aria-selected="false" aria-controls="p-groups" data-tab="groups">The four groups</button>
+  <button role="tab" id="t-test" aria-selected="false" aria-controls="p-test" data-tab="test">Run a test</button>
+  <button role="tab" id="t-safety" aria-selected="false" aria-controls="p-safety" data-tab="safety">Safety check</button>
+</nav>
+
+<!-- TAB 1 -->
+<section class="panel" id="p-diner" role="tabpanel" aria-labelledby="t-diner">
+<p class="lead">Pull a random diner from the dataset, or describe one yourself. The page scores how likely they are to drift away, puts them in a group, and shows the offer and message the system would use.</p>
+<div class="grid2">
+ <div class="card">
+  <h2>Diner</h2>
+  <div class="chips" id="presets" aria-label="Example diners"></div>
+  <div style="margin:8px 0 0"><button class="ghost" id="rand" type="button">Random diner from the dataset</button> <span class="note" id="rand-note" style="margin:0 0 0 6px"></span></div>
+  <div class="row"><div><label for="in-name">First name</label><input type="text" id="in-name" value="Alex" maxlength="20"></div>
+  <div><label for="in-cuisine">Favorite cuisine</label><select id="in-cuisine"></select></div></div>
+  <label for="in-recency">Days since last visit</label><input type="number" id="in-recency" min="0" max="500" value="59">
+  <label for="in-total">Total visits so far</label><input type="number" id="in-total" min="1" max="60" value="7">
+  <div class="row"><div><label for="in-v90">Visits in last 90 days</label><input type="number" id="in-v90" min="0" max="40" value="1"></div>
+  <div><label for="in-v180">Visits in last 180 days</label><input type="number" id="in-v180" min="0" max="60" value="3"></div></div>
+  <label for="in-tenure">Days since first visit</label><input type="number" id="in-tenure" min="0" max="700" value="279">
+  <label for="in-spend">Average bill ($)</label><input type="number" id="in-spend" min="10" max="400" value="90">
+  <p class="note" id="norm-note" aria-live="polite"></p>
+ </div>
+ <div class="card" aria-live="polite">
+  <h2>What the system does with this diner</h2>
+  <div class="row" style="align-items:center"><div style="flex:0 0 auto"><div class="big num" id="o-score">57%</div><div class="note" style="margin:0">chance of no visit in the next 45 days</div></div>
+   <div><div class="meter"><i id="o-meter" style="width:57%"></i></div><span class="pill" id="o-group">Lapsing regulars</span></div></div>
+  <dl class="kv" id="o-kv"></dl>
+  <p id="o-why" style="margin:6px 0"></p>
+  <h2 style="margin-top:14px">Offer and message</h2>
+  <div id="o-offer"></div>
+  <div id="o-msgs"></div>
+  <h2 style="margin-top:14px">Ask Claude to write one for this diner</h2>
+  <p class="note" style="margin-top:0">Claude writes a custom push message. The safety rules then check it.</p>
+  <button class="primary" id="ask-claude" type="button">Write a message</button>
+  <div id="claude-out" aria-live="polite"></div>
+ </div>
+</div>
+<p class="note">The score here is a simplified version of the project's model, using the same signals. On a later time window it scores <span class="num" id="auc-simple"></span> AUC against <span class="num" id="auc-full"></span> for the full model.</p>
+</section>
+
+<!-- TAB 2 -->
+<section class="panel" id="p-groups" role="tabpanel" aria-labelledby="t-groups" hidden>
+<p class="lead">Fixed rules sort the 60,000 synthetic diners into four groups. Claude proposed one idea for each, citing these numbers. Group sizes are from the project's run.</p>
+<div class="cards" id="group-cards"></div>
+<p class="note">32,840 other diners are in none of the four groups and get no offer. Claude's ideas for this project were written in a chat session and saved as files, not generated by this page.</p>
+</section>
+
+<!-- TAB 3 -->
+<section class="panel" id="p-test" role="tabpanel" aria-labelledby="t-test" hidden>
+<p class="lead">Pick a group and an offer size. The test gives the offer to most diners, keeps a holdout group that gets nothing, and compares how many in each group dined within 30 days. Run it again to see another random draw.</p>
+<div class="grid2">
+ <div class="card">
+  <h2>Set up the test</h2>
+  <label for="t-seg">Group</label><select id="t-seg"></select>
+  <label>Extra back on the next meal</label>
+  <div class="chips" id="t-depth" role="group" aria-label="Offer size"></div>
+  <label for="t-margin">Share of each extra dollar the company keeps: <span class="num" id="t-margin-v">40%</span></label>
+  <input type="range" id="t-margin" min="10" max="80" step="5" value="40" style="width:100%">
+  <p class="note" id="t-thr"></p>
+  <div style="margin-top:12px"><button class="primary" id="t-run" type="button">Run the test</button> <button class="ghost" id="t-again" type="button" hidden>Run again (new draw)</button></div>
+  <div class="dots" id="t-dots" aria-label="Draws"></div>
+ </div>
+ <div class="card" id="t-out" aria-live="polite"><h2>Result</h2><p class="note">Press "Run the test".</p></div>
+</div>
+<p class="note">Each draw is a separate simulated test from the same synthetic world, so numbers differ slightly from the project's main run. Spending here is gross dining spend, not company revenue.</p>
+</section>
+
+<!-- TAB 4 -->
+<section class="panel" id="p-safety" role="tabpanel" aria-labelledby="t-safety" hidden>
+<p class="lead">Every idea and message passes through these rules in code before anything can be sent. Try to get a bad message through.</p>
+<div class="grid2">
+ <div class="card">
+  <h2>Check a message</h2>
+  <label for="s-title">Title</label><input type="text" id="s-title" value="Dinner on us">
+  <label for="s-body">Message</label><textarea id="s-body">FREE dinner!! Act now, last chance for 20% back</textarea>
+  <div class="row"><div><label for="s-pct">Offer in this campaign</label><select id="s-pct"><option>5</option><option>10</option><option selected>20</option></select></div>
+  <div><label for="s-ch">Channel</label><select id="s-ch"><option value="push">Push</option><option value="email">Email</option></select></div></div>
+  <div class="chips" style="margin-top:12px"><button class="chip" type="button" id="s-good">Try a good message</button><button class="chip" type="button" id="s-bad">Try a bad one</button></div>
+ </div>
+ <div class="card" aria-live="polite"><h2>Result</h2><div id="s-out"></div></div>
+</div>
+<div class="grid2" style="margin-top:16px">
+ <div class="card"><h2>Who can be contacted?</h2>
+  <label class="chips" style="font-weight:400"><span class="chip"><input type="checkbox" id="c-push" checked> Opted in to push</span><span class="chip"><input type="checkbox" id="c-email"> Opted in to email</span></label>
+  <label for="c-recent">Messages already received in the last 7 days</label><input type="number" id="c-recent" min="0" max="10" value="0">
+ </div>
+ <div class="card" aria-live="polite"><h2>Decision</h2><div id="c-out"></div></div>
+</div>
+</section>
+
+<footer>
+ <strong>What is real and what is not.</strong> The diners, visits and test outcomes are simulated. The offers' effects were set by me in a hidden answer key, so no result here says anything about real customers. Messages are never sent. The "Write a message" button is a live call to Claude; the rest runs in this page.
+</footer>
+</div>
+
+<script>
+const DATA = __DATA__;
+const M = DATA.model, GRID = DATA.grid, DINERS = DATA.diners;
+const $ = id => document.getElementById(id);
+const CUISINES = ["Italian","Japanese","Mexican","American","Steakhouse","Seafood","Mediterranean","Thai","Indian","Pizza"];
+const GROUPS = {
+  lapsing_regulars:{name:"Lapsing regulars",pct:10,scan:DATA.scan.find(s=>s.segment==="lapsing_regulars"),
+    rule:"3 or more visits in 180 days, last seen under 100 days ago, and a drift score of 50% or more.",
+    idea:"They still have the habit but are drifting, so a modest one-time bonus at a place they know could bring them back before it fades.",
+    exp:"About 5 points more diners returning."},
+  new_one_and_done:{name:"New one-time diners",pct:20,scan:DATA.scan.find(s=>s.segment==="new_one_and_done"),
+    rule:"Exactly one visit, and first visit within the last 120 days.",
+    idea:"A second-visit bonus turns a first meal into a habit while the experience is fresh. The segment is small, so a deeper offer keeps total cost low.",
+    exp:"About 6 points more diners returning."},
+  dormant_valuable:{name:"Long-lapsed diners",pct:10,scan:DATA.scan.find(s=>s.segment==="dormant_valuable"),
+    rule:"4 or more visits ever, but none in the last 100 days.",
+    idea:"Very cold, so Claude expected only a small lift and most of the bonus going to the few who return anyway. The group is large, so even small lifts matter.",
+    exp:"About 2 points more diners returning."},
+  loyal_active:{name:"Loyal active diners",pct:0,scan:DATA.scan.find(s=>s.segment==="loyal_active"),
+    rule:"5 or more visits in 90 days and a drift score under 25%.",
+    idea:"Claude skipped this group. They are unlikely to drift, so a bonus would mostly pay people who would have come anyway.",
+    exp:"No offer proposed."}
+};
+const COPY = {
+  lapsing_regulars:[["familiar_place","{F}, your table is waiting","It's been a while since {FAV}. Dine there and earn an extra {B}% back."],["reward_forward","Extra {B}% back on your next meal","{F}, earn an extra {B}% back the next time you dine out. Any restaurant counts."],["discovery","Something new in {CU}","Try {REC} and earn an extra {B}% back on your next visit."]],
+  new_one_and_done:[["discovery","Your second visit earns more","Enjoyed your first meal, {F}? Try {REC} and earn an extra {B}% back."],["familiar_place","Back to {FAV}?","Go back to {FAV} and earn an extra {B}% back on your next meal."],["reward_forward","Extra {B}% back, just for you","{F}, your next meal earns an extra {B}% back. One visit, any restaurant."]],
+  dormant_valuable:[["reward_forward","We've saved you a reward","{F}, dine out again and earn an extra {B}% back. Any restaurant counts."],["familiar_place","Miss {FAV}?","It's been a while, {F}. Visit {FAV} and earn an extra {B}% back."],["discovery","New {CU} spot nearby","Try {REC} and earn an extra {B}% back on your next visit."]]
+};
+const PRESETS = [
+  {n:"Drifting regular",name:"Jordan",cu:"Japanese",r:59,t:7,v90:1,v180:3,ten:279,sp:90},
+  {n:"New diner",name:"Sam",cu:"Italian",r:40,t:1,v90:1,v180:1,ten:40,sp:95},
+  {n:"Long gone",name:"Priya",cu:"Thai",r:233,t:6,v90:0,v180:0,ten:500,sp:97},
+  {n:"Loyal regular",name:"Diego",cu:"Mexican",r:8,t:24,v90:8,v180:14,ten:400,sp:97}
+];
+
+/* ---- safety rules (same rules as guardrails.py) ---- */
+const BANNED=[[/\bfree\b/i,"Says 'free'. The offer is extra rewards, not free food."],[/guarantee/i,"Makes a guarantee."],[/last chance|act now|expires? (today|tonight)|hurry/i,"Uses false urgency."],[/!{2,}/,"Uses multiple exclamation marks."],[/\b[A-Z]{5,}\b/,"Shouts in capital letters."],[/\$\s?\d/,"Quotes a dollar amount we cannot verify per diner."],[/you spent|your spending|your balance|diet|health|calories/i,"Refers to sensitive or unverifiable personal data."]];
+function checkCopy(title,body,pct,channel){
+  const all=title+" "+body, out=[];
+  BANNED.forEach(([re,why])=>out.push([!re.test(all),why.replace(/^(Says|Makes|Uses|Shouts|Quotes|Refers)/,m=>({Says:"Does not say",Makes:"Makes no",Uses:"Does not use",Shouts:"Does not shout",Quotes:"Quotes no",Refers:"Does not refer"}[m])).replace("Does not say 'free'. The offer is extra rewards, not free food.","Does not say 'free' (the offer is extra rewards)").replace("Makes no a guarantee.","Makes no guarantee").replace("Does not use false urgency.","No false urgency").replace("Does not use multiple exclamation marks.","No double exclamation marks").replace("Does not shout in capital letters.","No shouting in capitals").replace("Quotes no a dollar amount we cannot verify per diner.","No unverifiable dollar amounts").replace("Does not refer to sensitive or unverifiable personal data.","No sensitive personal data"),why]));
+  out.push([all.includes(pct+"%"),all.includes(pct+"%")?"States the real offer ("+pct+"%)":"Does not state the real offer ("+pct+"%)","The message must state the offer percentage accurately."]);
+  const ex=(all.match(/!/g)||[]).length; out.push([ex<=1,ex<=1?"At most one exclamation mark":"More than one exclamation mark",""]);
+  if(channel==="push") out.push([body.length<=110,body.length<=110?"Push body within 110 characters ("+body.length+")":"Push body too long ("+body.length+" of 110)",""]);
+  return out;
+}
+function renderChecks(el,res){
+  el.textContent="";
+  const ul=document.createElement("ul");ul.className="checks";
+  res.forEach(([ok,label])=>{const li=document.createElement("li");const t=document.createElement("span");t.className="tag "+(ok?"ok":"no");t.textContent=ok?"PASS":"FAIL";const s=document.createElement("span");s.textContent=label;li.append(t,s);ul.append(li)});
+  const bad=res.filter(r=>!r[0]).length;
+  const v=document.createElement("p");v.style.margin="0 0 6px";const p=document.createElement("span");p.className="pill "+(bad?"bad":"good");p.textContent=bad?"Blocked: "+bad+" rule"+(bad>1?"s":"")+" failed":"Approved: all rules passed";v.append(p);
+  el.append(v,ul);
+}
+
+/* ---- scoring ---- */
+function norm(){
+  let r=+$("in-recency").value||0,t=Math.max(1,+$("in-total").value||1),ten=+$("in-tenure").value||0,v90=+$("in-v90").value||0,v180=+$("in-v180").value||0;
+  const notes=[];
+  r=Math.max(0,r); if(ten<r){ten=r;notes.push("First visit can't be after the last one, so days since first visit was raised.")}
+  if(v180>t){v180=t;notes.push("Visits in 180 days can't exceed total visits.")}
+  if(v90>v180){v90=v180;notes.push("Visits in 90 days can't exceed visits in 180 days.")}
+  if(r>=90&&v90>0){v90=0;notes.push("Last visit was over 90 days ago, so visits in 90 days is 0.")}
+  if(r>=180&&v180>0){v180=0;notes.push("Last visit was over 180 days ago, so visits in 180 days is 0.")}
+  if(ten<=180&&v180<v90){v180=v90}
+  $("in-recency").value=r;$("in-total").value=t;$("in-tenure").value=ten;$("in-v90").value=v90;$("in-v180").value=v180;
+  $("norm-note").textContent=notes.join(" ");
+  return {r,t,ten,v90,v180,sp:Math.max(10,+$("in-spend").value||90)};
+}
+function score(d){
+  const gap=d.t>1?Math.max((d.ten-d.r)/(d.t-1),0):M.median_gap;
+  const over=d.r/Math.max(gap,1), rate=d.t/(Math.max(d.ten,30)/30);
+  const x=[Math.log1p(d.r),d.ten,Math.log1p(d.t),Math.log1p(d.v90),Math.log1p(d.v180),Math.log1p(d.sp),Math.log1p(over),Math.log1p(rate)];
+  let z=M.b; x.forEach((v,i)=>{z+=M.w[i]*(v-M.mean[i])/M.std[i]});
+  return {p:1/(1+Math.exp(-z)),gap,over};
+}
+function groupOf(d,p){
+  if(d.t===1&&d.ten<=120)return "new_one_and_done";
+  if(d.v180>=3&&p>=.5&&d.r<=100)return "lapsing_regulars";
+  if(d.r>100&&d.t>=4)return "dormant_valuable";
+  if(d.v90>=5&&p<.25)return "loyal_active";
+  return "other";
+}
+let current=null;
+function fill(tpl,name,cu){return tpl.replaceAll("{F}",name).replaceAll("{FAV}",cu+" House #12").replaceAll("{REC}",cu+" Garden #7").replaceAll("{CU}",cu)}
+function renderDiner(){
+  const d=norm(), s=score(d), g=groupOf(d,s.p), name=$("in-name").value.trim()||"Diner", cu=$("in-cuisine").value;
+  current={d,s,g,name,cu};
+  $("o-score").textContent=Math.round(s.p*100)+"%";$("o-meter").style.width=Math.round(s.p*100)+"%";
+  const G=GROUPS[g];$("o-group").textContent=G?G.name:"Not in a target group";
+  const kv=$("o-kv");kv.textContent="";
+  [["Usual gap between visits",d.t>1?Math.round(s.gap)+" days":"unknown (one visit)"],["Days since last visit",d.r+" days"],["Compared with usual",d.t>1?s.over.toFixed(1)+"x as long":"n/a"]].forEach(([a,b])=>{const dt=document.createElement("dt");dt.textContent=a;const dd=document.createElement("dd");dd.textContent=b;kv.append(dt,dd)});
+  $("o-why").textContent=G?"Rule: "+G.rule:"This diner matches none of the four rules, so the system makes no offer.";
+  const off=$("o-offer"),ms=$("o-msgs");off.textContent="";ms.textContent="";
+  const p=document.createElement("p");p.style.margin="0 0 6px";
+  if(G&&G.pct){p.textContent="Offer: extra "+G.pct+"% back on the next meal, by push. "+G.idea;off.append(p);
+    COPY[g].forEach(([ang,ti,bo])=>{const m=document.createElement("div");m.className="msg";const b=document.createElement("b");b.textContent=fill(ti,name,cu).replaceAll("{B}",G.pct);const sp=document.createElement("span");sp.textContent=fill(bo,name,cu).replaceAll("{B}",G.pct);const em=document.createElement("em");em.textContent="Style: "+ang.replace("_"," ");m.append(b,sp,em);ms.append(m)});
+  }else{p.textContent=g==="loyal_active"?GROUPS.loyal_active.idea:"No offer proposed.";off.append(p)}
+  $("ask-claude").disabled=!(G&&G.pct);
+  $("claude-out").textContent="";
+}
+
+/* ---- random diner from the synthetic dataset ---- */
+function randomDiner(){
+  const order=["lapsing_regulars","new_one_and_done","dormant_valuable","loyal_active","other"];
+  const seg=order[Math.floor(Math.random()*order.length)];
+  const pool=DINERS.filter(x=>x[8]===seg), x=pool[Math.floor(Math.random()*pool.length)];
+  $("in-name").value=x[0];$("in-cuisine").value=x[1];$("in-recency").value=x[2];$("in-total").value=x[3];$("in-v90").value=x[4];$("in-v180").value=x[5];$("in-tenure").value=x[6];$("in-spend").value=x[7];
+  [...$("presets").children].forEach(c=>c.setAttribute("aria-pressed","false"));
+  $("rand-note").textContent="A real row from the synthetic dataset.";
+  renderDiner();
+}
+/* ---- ask Claude ---- */
+async function askClaude(){
+  if(!current||!GROUPS[current.g]||!GROUPS[current.g].pct)return;
+  const sample=await claude.use("sample"); const out=$("claude-out");
+  if(!sample){out.textContent="Live Claude is not available in this view.";return}
+  const {d,g,name,cu}=current,pct=GROUPS[g].pct,btn=$("ask-claude");btn.disabled=true;out.textContent="Claude is writing...";
+  const prompt="You write push notifications for a restaurant-rewards app. Diner: first name "+name+", favorite cuisine "+cu+", "+d.t+" visits, last visit "+d.r+" days ago, group \""+GROUPS[g].name+"\". Offer: an extra "+pct+"% back on their next meal. Write ONE push notification. Title at most 40 characters, body at most 110 characters. State the offer as exactly "+pct+"%. Rules: no word 'free', no guarantees, no urgency tricks, at most one exclamation mark, no dollar amounts, no mention of spending, health or diet, no words in all capitals. Warm, plain tone. Reply with JSON only: {\"title\":\"...\",\"body\":\"...\"}";
+  try{
+    const r=await sample(prompt,{cache:false}); const t=r.text; const j=JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));
+    out.textContent="";const m=document.createElement("div");m.className="msg";const b=document.createElement("b");b.textContent=String(j.title);const s=document.createElement("span");s.textContent=String(j.body);const em=document.createElement("em");em.textContent="Written live by Claude for this diner";m.append(b,s,em);
+    const box=document.createElement("div");out.append(m,box);renderChecks(box,checkCopy(String(j.title),String(j.body),pct,"push"));
+  }catch(e){out.textContent=(e&&e.code==="rate_limited")?"Too many requests right now. Try again in a minute.":"Claude could not answer this time. Try again."}
+  btn.disabled=false;
+}
+
+/* ---- groups tab ---- */
+function renderGroups(){
+  const box=$("group-cards");
+  Object.entries(GROUPS).forEach(([k,G])=>{
+    const c=document.createElement("div");c.className="card";
+    const h=document.createElement("h3");h.textContent=G.name;const sub=document.createElement("div");sub.className="sub";sub.textContent=G.scan.n.toLocaleString()+" diners";
+    const kv=document.createElement("dl");kv.className="kv";
+    [["Chance of drifting",Math.round(G.scan.avg_lapse_prob*100)+"%"],["Median days since last visit",String(G.scan.median_recency_days)],["Typical bill","$"+Math.round(G.scan.avg_check)],["Can be contacted",Math.round(G.scan.consentable_share*100)+"%"]].forEach(([a,b])=>{const dt=document.createElement("dt");dt.textContent=a;const dd=document.createElement("dd");dd.textContent=b;kv.append(dt,dd)});
+    const r=document.createElement("p");r.textContent="Rule: "+G.rule;
+    const i=document.createElement("p");i.textContent="Claude's idea: "+G.idea;
+    const o=document.createElement("p");const pl=document.createElement("span");pl.className="pill "+(G.pct?"":"warn");pl.textContent=G.pct?"Offer: extra "+G.pct+"% back":"No offer";o.append(pl," ",document.createTextNode(G.exp));
+    c.append(h,sub,kv,r,i,o);box.append(c);
+  });
+}
+
+/* ---- test tab ---- */
+let tState={seg:"lapsing_regulars",depth:10,k:0,ran:false};
+function rowFor(k){return GRID.find(r=>r.seg===tState.seg&&r.depth===tState.depth&&r.k===k)}
+function thr(){return 100/(+$("t-margin").value)}
+function verdict(r){
+  const T=thr(),sig=r.lo>0&&r.p<.05;
+  if(sig&&r.roi>=T)return["good","Worth scaling","The lift is clear and each bonus dollar brings back more than the "+T.toFixed(2)+" dollars of spending needed to break even."];
+  if(r.roihi<T)return["bad","Stop: cannot pay back","Even the most optimistic reading of this test returns less than "+T.toFixed(2)+" dollars of spending per bonus dollar."];
+  return["warn","Not sure yet",sig?"The lift looks real, but the return is below the "+T.toFixed(2)+" dollars needed to break even.":"The data cannot rule out a profitable effect, and it cannot confirm one. This test was too small to tell."];
+}
+function bar(label,v,max,cls){return '<g><text x="0" y="0" class="m">'+label+'</text></g>'}
+function renderTest(){
+  const out=$("t-out"),r=rowFor(tState.k);out.textContent="";
+  const h=document.createElement("h2");h.textContent=GROUPS[tState.seg].name+", extra "+tState.depth+"% back";out.append(h);
+  const [cls,head,why]=verdict(r);
+  const v=document.createElement("p");v.style.margin="0 0 8px";const pill=document.createElement("span");pill.className="pill "+cls;pill.textContent=head;v.append(pill," ",document.createTextNode(why));out.append(v);
+  // bars
+  const W=520,mx=Math.max(r.rt,r.rc)*1.3,wb=x=>Math.round(x/mx*(W-150));
+  const svg='<svg viewBox="0 0 '+W+' 92" width="100%" role="img" aria-label="Share who dined: offer group '+(r.rt*100).toFixed(1)+' percent, holdout '+(r.rc*100).toFixed(1)+' percent"><text x="0" y="20" class="m">Offer group</text><rect x="112" y="8" width="'+wb(r.rt)+'" height="16" rx="3" fill="var(--accent)"/><text x="'+(118+wb(r.rt))+'" y="21">'+(r.rt*100).toFixed(1)+'%</text><text x="0" y="52" class="m">Holdout</text><rect x="112" y="40" width="'+wb(r.rc)+'" height="16" rx="3" fill="var(--muted)"/><text x="'+(118+wb(r.rc))+'" y="53">'+(r.rc*100).toFixed(1)+'%</text><text x="112" y="82" class="m">dined within 30 days ('+r.nt.toLocaleString()+' offered, '+r.nc.toLocaleString()+' held out)</text></svg>';
+  const d1=document.createElement("div");d1.innerHTML=svg;out.append(d1);
+  // interval
+  const lo=-0.12,hi=0.26,X=x=>Math.round(40+(Math.min(Math.max(x,lo),hi)-lo)/(hi-lo)*440);
+  const ticks=[-0.1,0,0.1,0.2].map(t=>'<text x="'+X(t)+'" y="62" text-anchor="middle" class="m">'+(t>0?"+":"")+Math.round(t*100)+'</text>').join("");
+  const svg2='<svg viewBox="0 0 520 100" width="100%" role="img" aria-label="Lift '+(r.lift*100).toFixed(1)+' points, 95 percent interval '+(r.lo*100).toFixed(1)+' to '+(r.hi*100).toFixed(1)+'"><line x1="'+X(0)+'" y1="10" x2="'+X(0)+'" y2="48" stroke="var(--muted)" stroke-dasharray="3 3"/><line x1="'+X(r.lo)+'" y1="30" x2="'+X(r.hi)+'" y2="30" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/><circle cx="'+X(r.lift)+'" cy="30" r="6" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>'+ticks+'<text x="260" y="88" text-anchor="middle" class="m">lift in percentage points (line = 95% interval)</text></svg>';
+  const d2=document.createElement("div");d2.innerHTML=svg2;out.append(d2);
+  const kv=document.createElement("dl");kv.className="kv";
+  [["Lift",(r.lift>=0?"+":"")+(r.lift*100).toFixed(1)+" points ("+(r.lo>=0?"+":"")+(r.lo*100).toFixed(1)+" to "+(r.hi>=0?"+":"")+(r.hi*100).toFixed(1)+")"],["Bonus paid","$"+Math.round(r.cost).toLocaleString()],["Extra spending per bonus dollar","$"+r.roi.toFixed(2)+"  (needs $"+thr().toFixed(2)+")"],["Could be luck?",r.p<.001?"p < 0.001":"p = "+r.p.toFixed(3)]].forEach(([a,b])=>{const dt=document.createElement("dt");dt.textContent=a;const dd=document.createElement("dd");dd.textContent=b;kv.append(dt,dd)});
+  out.append(kv);
+  const det=document.createElement("details");const sm=document.createElement("summary");sm.textContent="Reveal the hidden answer key";sm.style.cursor="pointer";const pp=document.createElement("p");pp.className="note";pp.textContent="The true average lift for these diners was "+(r.true>=0?"+":"")+(r.true*100).toFixed(1)+" points. A test only estimates it, which is why the estimate and the answer differ.";det.append(sm,pp);out.append(det);
+  const dots=$("t-dots");dots.textContent="";const lab=document.createElement("span");lab.className="note";lab.style.margin="0";lab.textContent="Draws:";dots.append(lab);
+  let nsig=0;for(let k=0;k<5;k++){const rr=rowFor(k),sg=rr.lo>0&&rr.p<.05;if(sg)nsig++;const b=document.createElement("button");b.type="button";b.className="dot"+(sg?" sig":"");b.textContent=String(k+1);b.setAttribute("aria-pressed",k===tState.k?"true":"false");b.setAttribute("aria-label","Draw "+(k+1)+(sg?", clear lift":", no clear lift"));b.onclick=()=>{tState.k=k;renderTest()};dots.append(b)}
+  const sm2=document.createElement("span");sm2.className="note";sm2.style.margin="0";sm2.textContent=nsig+" of 5 draws showed a clear lift. Shaded = clear lift.";dots.append(sm2);
+  $("t-again").hidden=false;
+}
+function setupTest(){
+  const sel=$("t-seg");Object.entries(GROUPS).forEach(([k,G])=>{const o=document.createElement("option");o.value=k;o.textContent=G.name;sel.append(o)});
+  sel.onchange=()=>{tState.seg=sel.value;tState.k=0;if(tState.ran)renderTest()};
+  const dp=$("t-depth");[5,10,20].forEach(x=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=x+"%";b.setAttribute("aria-pressed",x===tState.depth?"true":"false");b.onclick=()=>{tState.depth=x;tState.k=0;[...dp.children].forEach(c=>c.setAttribute("aria-pressed",c===b?"true":"false"));if(tState.ran)renderTest()};dp.append(b)});
+  const mg=$("t-margin"),upd=()=>{$("t-margin-v").textContent=mg.value+"%";$("t-thr").textContent="Break-even: each bonus dollar must bring back at least $"+thr().toFixed(2)+" of extra spending. Lower the margin and fewer offers pass.";if(tState.ran)renderTest()};
+  mg.oninput=upd;upd();
+  $("t-run").onclick=()=>{tState.ran=true;tState.k=0;renderTest()};
+  $("t-again").onclick=()=>{tState.k=(tState.k+1)%5;renderTest()};
+}
+
+/* ---- safety tab ---- */
+function renderSafety(){renderChecks($("s-out"),checkCopy($("s-title").value,$("s-body").value,+$("s-pct").value,$("s-ch").value))}
+function renderContact(){
+  const push=$("c-push").checked,em=$("c-email").checked,rec=+$("c-recent").value||0,o=$("c-out");o.textContent="";
+  const p=document.createElement("p");p.style.margin="0";const pill=document.createElement("span");
+  if(!(push||em)){pill.className="pill bad";pill.textContent="Not contacted";p.append(pill," They have not opted in to any channel.")}
+  else if(rec>=2){pill.className="pill bad";pill.textContent="Not contacted";p.append(pill," They already got "+rec+" messages this week. The limit is 2.")}
+  else{pill.className="pill good";pill.textContent="Can be contacted";p.append(pill," By "+(push?"push":"email")+(push?" (push is used when available).":"."))}
+  o.append(p);
+}
+
+/* ---- boot ---- */
+function show(tab){["diner","groups","test","safety"].forEach(t=>{$("p-"+t).hidden=t!==tab;$("t-"+t).setAttribute("aria-selected",t===tab?"true":"false")});try{history.replaceState(null,"","#"+tab)}catch(e){}}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.tab));
+CUISINES.forEach(c=>{const o=document.createElement("option");o.textContent=c;$("in-cuisine").append(o)});$("in-cuisine").value="Japanese";
+PRESETS.forEach((p,i)=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=p.n;b.onclick=()=>{$("in-name").value=p.name;$("in-cuisine").value=p.cu;$("in-recency").value=p.r;$("in-total").value=p.t;$("in-v90").value=p.v90;$("in-v180").value=p.v180;$("in-tenure").value=p.ten;$("in-spend").value=p.sp;[...$("presets").children].forEach(c=>c.setAttribute("aria-pressed",c===b?"true":"false"));$("rand-note").textContent="";renderDiner()};$("presets").append(b)});
+$("rand").onclick=randomDiner;
+["in-name","in-cuisine","in-recency","in-total","in-v90","in-v180","in-tenure","in-spend"].forEach(id=>{$(id).addEventListener("input",()=>{[...$("presets").children].forEach(c=>c.setAttribute("aria-pressed","false"));$("rand-note").textContent="";renderDiner()})});
+$("auc-simple").textContent=M.auc.toFixed(3);$("auc-full").textContent=M.auc_gbm.toFixed(3);
+$("ask-claude").onclick=askClaude;
+renderGroups();setupTest();
+["s-title","s-body","s-pct","s-ch"].forEach(id=>$(id).addEventListener("input",renderSafety));
+$("s-good").onclick=()=>{$("s-title").value="Your table is waiting";$("s-body").value="It's been a while since Thai House #3. Dine there and earn an extra 10% back.";$("s-pct").value="10";renderSafety()};
+$("s-bad").onclick=()=>{$("s-title").value="Dinner on us";$("s-body").value="FREE dinner!! Act now, last chance for 20% back";$("s-pct").value="20";renderSafety()};
+["c-push","c-email","c-recent"].forEach(id=>$(id).addEventListener("input",renderContact));
+randomDiner();renderSafety();renderContact();
+const h0=(location.hash||"").slice(1);if(["diner","groups","test","safety"].includes(h0))show(h0);
+window.addEventListener("hashchange",()=>{const h=(location.hash||"").slice(1);if(["diner","groups","test","safety"].includes(h))show(h)});
+</script>
+</body>
+</html>

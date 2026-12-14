@@ -1,0 +1,1642 @@
+[
+  [
+    {
+      "mock_send": true,
+      "endpoint": "POST /users/track",
+      "payload": {
+        "attributes": [
+          {
+            "external_id": "33185",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #312",
+            "rec_restaurant": "Pizza House #283",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "34172",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #593",
+            "rec_restaurant": "Mediterranean House #590",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "49752",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #185",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "48830",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #51",
+            "rec_restaurant": "Japanese House #223",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "28027",
+            "top_cuisine": "American",
+            "fav_restaurant": "Steakhouse House #584",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "4432",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Japanese House #441",
+            "rec_restaurant": "Italian House #267",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "37695",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #575",
+            "rec_restaurant": "Japanese House #579",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "14466",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #286",
+            "rec_restaurant": "Indian House #394",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "51840",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #223",
+            "rec_restaurant": "Japanese House #574",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "2366",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #267",
+            "rec_restaurant": "Italian House #65",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "25282",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #320",
+            "rec_restaurant": "Mexican House #334",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "27021",
+            "top_cuisine": "Thai",
+            "fav_restaurant": "Thai House #268",
+            "rec_restaurant": "Thai House #168",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "19523",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #501",
+            "rec_restaurant": "Pizza House #45",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "36126",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #308",
+            "rec_restaurant": "Steakhouse House #263",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "47824",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #71",
+            "rec_restaurant": "Mediterranean House #400",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "8808",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Pizza House #404",
+            "rec_restaurant": "Mediterranean House #369",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "42046",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "American House #233",
+            "rec_restaurant": "Steakhouse House #296",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "58353",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #403",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "34593",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #593",
+            "rec_restaurant": "Mediterranean House #590",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "24267",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #117",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "4952",
+            "top_cuisine": "American",
+            "fav_restaurant": "Mexican House #571",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "51958",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #593",
+            "rec_restaurant": "Mediterranean House #590",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "47727",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #499",
+            "rec_restaurant": "Italian House #160",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "2947",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #312",
+            "rec_restaurant": "Pizza House #283",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "55327",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #116",
+            "rec_restaurant": "Mediterranean House #219",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "22584",
+            "top_cuisine": "Thai",
+            "fav_restaurant": "Thai House #492",
+            "rec_restaurant": "Thai House #324",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "16605",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #312",
+            "rec_restaurant": "Pizza House #283",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "55188",
+            "top_cuisine": "American",
+            "fav_restaurant": "Seafood House #141",
+            "rec_restaurant": "American House #541",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "41268",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #277",
+            "rec_restaurant": "Steakhouse House #390",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "42613",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #344",
+            "rec_restaurant": "American House #52",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "18016",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #98",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "59463",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #124",
+            "rec_restaurant": "Japanese House #223",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "53867",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "American House #117",
+            "rec_restaurant": "Seafood House #209",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "47474",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #141",
+            "rec_restaurant": "Seafood House #456",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "26039",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #369",
+            "rec_restaurant": "Mediterranean House #358",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "29885",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #466",
+            "rec_restaurant": "American House #585",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "25540",
+            "top_cuisine": "American",
+            "fav_restaurant": "Steakhouse House #263",
+            "rec_restaurant": "American House #344",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "129",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Pizza House #104",
+            "rec_restaurant": "Italian House #327",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "34720",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #280",
+            "rec_restaurant": "Indian House #70",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "32842",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Mediterranean House #197",
+            "rec_restaurant": "Japanese House #240",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "32207",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #403",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "40046",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #574",
+            "rec_restaurant": "Japanese House #223",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "20120",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #217",
+            "rec_restaurant": "Japanese House #279",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "35309",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #364",
+            "rec_restaurant": "Indian House #70",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "13696",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #139",
+            "rec_restaurant": "Seafood House #155",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "55993",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Seafood House #274",
+            "rec_restaurant": "Japanese House #240",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "2808",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #315",
+            "rec_restaurant": "Mexican House #416",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "27104",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #263",
+            "rec_restaurant": "Steakhouse House #308",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "9573",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #200",
+            "rec_restaurant": "Mediterranean House #116",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          },
+          {
+            "external_id": "59608",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Indian House #157",
+            "rec_restaurant": "Seafood House #64",
+            "bonus_pct": 10,
+            "experiment_id": "H1",
+            "experiment_arm": "bonus10"
+          }
+        ]
+      }
+    },
+    {
+      "mock_send": true,
+      "endpoint": "POST /campaigns/trigger/send",
+      "payload": {
+        "campaign_id": "SIM-H1",
+        "broadcast": false,
+        "recipients": [
+          {
+            "external_user_id": "33185",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "34172",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "49752",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "48830",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "28027",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "4432",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "37695",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "14466",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "51840",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "2366",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "25282",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "27021",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "19523",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "36126",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "47824",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "8808",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "42046",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "58353",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "34593",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "24267",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "4952",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "51958",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "47727",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "2947",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "55327",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "22584",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "16605",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "55188",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "41268",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "42613",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "18016",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "59463",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "53867",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "47474",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "26039",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "29885",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "25540",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "129",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "34720",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "32842",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "32207",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "40046",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "20120",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "35309",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "13696",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "55993",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "2808",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "27104",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "9573",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "59608",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  [
+    {
+      "mock_send": true,
+      "endpoint": "POST /users/track",
+      "payload": {
+        "attributes": [
+          {
+            "external_id": "1077",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #174",
+            "rec_restaurant": "Steakhouse House #263",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "10449",
+            "top_cuisine": "Thai",
+            "fav_restaurant": "Thai House #361",
+            "rec_restaurant": "Thai House #468",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "2651",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #10",
+            "rec_restaurant": "Seafood House #528",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "44832",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #241",
+            "rec_restaurant": "Japanese House #240",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "26664",
+            "top_cuisine": "Thai",
+            "fav_restaurant": "Thai House #128",
+            "rec_restaurant": "Thai House #126",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "2670",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #575",
+            "rec_restaurant": "Japanese House #579",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "57312",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #12",
+            "rec_restaurant": "Mexican House #249",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "16366",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #137",
+            "rec_restaurant": "Mexican House #503",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "51947",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #289",
+            "rec_restaurant": "Indian House #1",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "1956",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #261",
+            "rec_restaurant": "Japanese House #279",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "41927",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #116",
+            "rec_restaurant": "Mediterranean House #219",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "18653",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #160",
+            "rec_restaurant": "Italian House #499",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "54590",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #197",
+            "rec_restaurant": "Mediterranean House #400",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "47831",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #277",
+            "rec_restaurant": "Steakhouse House #390",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "32040",
+            "top_cuisine": "Thai",
+            "fav_restaurant": "Thai House #518",
+            "rec_restaurant": "Thai House #268",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "19419",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #283",
+            "rec_restaurant": "Pizza House #312",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "52660",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #66",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "5062",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #246",
+            "rec_restaurant": "Mediterranean House #369",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "38989",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #531",
+            "rec_restaurant": "Italian House #499",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "5325",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #389",
+            "rec_restaurant": "Italian House #257",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "53565",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #283",
+            "rec_restaurant": "Pizza House #312",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "57055",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #299",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "3085",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #209",
+            "rec_restaurant": "Seafood House #552",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "4524",
+            "top_cuisine": "Pizza",
+            "fav_restaurant": "Pizza House #425",
+            "rec_restaurant": "Pizza House #104",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "25956",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #434",
+            "rec_restaurant": "Steakhouse House #296",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "19069",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #529",
+            "rec_restaurant": "American House #463",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "23895",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #451",
+            "rec_restaurant": "Indian House #70",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "31376",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #26",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "5621",
+            "top_cuisine": "Mediterranean",
+            "fav_restaurant": "Mediterranean House #488",
+            "rec_restaurant": "Mediterranean House #136",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "53859",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #416",
+            "rec_restaurant": "Mexican House #430",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "48868",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #191",
+            "rec_restaurant": "Seafood House #141",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "45517",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #109",
+            "rec_restaurant": "Steakhouse House #175",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "40218",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #575",
+            "rec_restaurant": "Japanese House #579",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "30741",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #360",
+            "rec_restaurant": "Steakhouse House #50",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "43675",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #308",
+            "rec_restaurant": "Steakhouse House #263",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "1296",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #503",
+            "rec_restaurant": "Mexican House #436",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "46870",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #416",
+            "rec_restaurant": "Mexican House #430",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "48997",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #175",
+            "rec_restaurant": "Steakhouse House #353",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "41059",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #466",
+            "rec_restaurant": "American House #585",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "57790",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #190",
+            "rec_restaurant": "Italian House #499",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "14394",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #464",
+            "rec_restaurant": "Steakhouse House #288",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "44788",
+            "top_cuisine": "Indian",
+            "fav_restaurant": "Indian House #566",
+            "rec_restaurant": "Indian House #21",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "6000",
+            "top_cuisine": "Seafood",
+            "fav_restaurant": "Seafood House #141",
+            "rec_restaurant": "Seafood House #456",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "34207",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #574",
+            "rec_restaurant": "Japanese House #223",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "41330",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #175",
+            "rec_restaurant": "Steakhouse House #353",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "472",
+            "top_cuisine": "Italian",
+            "fav_restaurant": "Italian House #110",
+            "rec_restaurant": "Italian House #257",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "49811",
+            "top_cuisine": "American",
+            "fav_restaurant": "American House #384",
+            "rec_restaurant": "American House #463",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "13746",
+            "top_cuisine": "Japanese",
+            "fav_restaurant": "Japanese House #403",
+            "rec_restaurant": "Japanese House #251",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "10058",
+            "top_cuisine": "Steakhouse",
+            "fav_restaurant": "Steakhouse House #175",
+            "rec_restaurant": "Steakhouse House #353",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          },
+          {
+            "external_id": "42456",
+            "top_cuisine": "Mexican",
+            "fav_restaurant": "Mexican House #370",
+            "rec_restaurant": "Mexican House #571",
+            "bonus_pct": 20,
+            "experiment_id": "H2",
+            "experiment_arm": "bonus20"
+          }
+        ]
+      }
+    },
+    {
+      "mock_send": true,
+      "endpoint": "POST /campaigns/trigger/send",
+      "payload": {
+        "campaign_id": "SIM-H2",
+        "broadcast": false,
+        "recipients": [
+          {
+            "external_user_id": "1077",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "10449",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "2651",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "44832",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "26664",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "2670",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "57312",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "16366",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "51947",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "1956",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "41927",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "18653",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "54590",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "47831",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "32040",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "19419",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "52660",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "5062",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "38989",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "5325",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "53565",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "57055",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "3085",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "4524",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "25956",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "19069",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "23895",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "31376",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "5621",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "53859",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "48868",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "45517",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "40218",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "30741",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "43675",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "1296",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "46870",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "48997",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "41059",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "57790",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "14394",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "44788",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "6000",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "34207",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "41330",
+            "trigger_properties": {
+              "copy_angle": "discovery",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "472",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "49811",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          },
+          {
+            "external_user_id": "13746",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "10058",
+            "trigger_properties": {
+              "copy_angle": "reward_forward",
+              "channel": "email"
+            }
+          },
+          {
+            "external_user_id": "42456",
+            "trigger_properties": {
+              "copy_angle": "familiar_place",
+              "channel": "push"
+            }
+          }
+        ]
+      }
+    }
+  ]
+]

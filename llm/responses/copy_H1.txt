@@ -1,0 +1,19 @@
+{
+ "variants": [
+  {
+   "angle": "familiar_place",
+   "title": "{{${first_name}}}, your table is waiting",
+   "body": "It's been a while since {{custom_attribute.${fav_restaurant}}}. Dine there and earn an extra {bonus}% back."
+  },
+  {
+   "angle": "reward_forward",
+   "title": "Extra {bonus}% back on your next meal",
+   "body": "{{${first_name}}}, earn an extra {bonus}% back the next time you dine out. Any restaurant counts."
+  },
+  {
+   "angle": "discovery",
+   "title": "Something new in {{custom_attribute.${top_cuisine}}}",
+   "body": "Try {{custom_attribute.${rec_restaurant}}} and earn an extra {bonus}% back on your next visit."
+  }
+ ]
+}

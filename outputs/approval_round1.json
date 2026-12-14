@@ -1,0 +1,40 @@
+{
+  "round": "round1",
+  "requested_at": "2026-12-10T20:29:17+00:00",
+  "summary": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "segment": "lapsing_regulars",
+        "action": {
+          "type": "bonus_rewards",
+          "bonus_pct": 10,
+          "channel_pref": "push"
+        },
+        "expected_lift_abs": 0.05
+      },
+      {
+        "id": "H2",
+        "segment": "new_one_and_done",
+        "action": {
+          "type": "bonus_rewards",
+          "bonus_pct": 20,
+          "channel_pref": "push"
+        },
+        "expected_lift_abs": 0.06
+      },
+      {
+        "id": "H3",
+        "segment": "dormant_valuable",
+        "action": {
+          "type": "bonus_rewards",
+          "bonus_pct": 10,
+          "channel_pref": "push"
+        },
+        "expected_lift_abs": 0.02
+      }
+    ]
+  },
+  "status": "approved",
+  "approver": "auto-approve (demo mode; no human reviewed this)"
+}

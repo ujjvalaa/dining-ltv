@@ -1,0 +1,20 @@
+{"hypotheses": [
+  {"id": "H1", "segment": "lapsing_regulars",
+   "hypothesis": "Regulars who are overdue against their own rhythm are still warm enough that a modest one-time bonus at a restaurant they already know will bring many of them back before the habit fades.",
+   "rationale": "4,239 users with a median of 4 visits in the last 180 days, last seen a median of 67 days ago, mean lapse risk 0.60 (not yet 0.90). They show the habit but are drifting, so there is room to move them. Average check is $97, so a 20% bonus costs about $19 per redeemed visit; I start at 10% to protect cost per incremental visit.",
+   "action": {"type": "bonus_rewards", "bonus_pct": 10, "channel_pref": "push"},
+   "primary_metric": "visit_rate_30d", "expected_lift_abs": 0.05, "primary_angle": "familiar_place",
+   "kill_criteria": "Stop if the optimistic end of the interval cannot reach the return threshold, or if the lift is not distinguishable from zero at the sample size we can afford."},
+  {"id": "H2", "segment": "new_one_and_done",
+   "hypothesis": "A second-visit bonus converts first-time diners into repeat diners while the first experience is still fresh, and the first repeat visit is where most long-term value is decided.",
+   "rationale": "1,589 users with exactly one visit (median 1 visit in 180 days), last seen a median of 51 days ago, lapse risk 0.60. Small and cheap to test, and this is the point in the lifecycle where habit forms. I use the full 20% because with no history there is little else to anchor the nudge on, and the segment is small enough to keep total cost low.",
+   "action": {"type": "bonus_rewards", "bonus_pct": 20, "channel_pref": "push"},
+   "primary_metric": "visit_rate_30d", "expected_lift_abs": 0.06, "primary_angle": "discovery",
+   "kill_criteria": "Stop if the second-visit rate does not move or if the return per reward dollar is clearly below threshold. Note the segment is small, so this test may be underpowered."},
+  {"id": "H3", "segment": "dormant_valuable",
+   "hypothesis": "Long-gone diners with real past history will respond to a visible reward, but only weakly, so a moderate bonus should be tested before any deeper one.",
+   "rationale": "14,873 users, the largest pool, with a median of 0 visits in the last 180 days, last seen a median of 233 days ago and lapse risk 0.90. Very cold, so I expect a small lift (about 2 points) and a high share of the bonus going to the few who return anyway. Size makes even small lifts worth knowing about.",
+   "action": {"type": "bonus_rewards", "bonus_pct": 10, "channel_pref": "push"},
+   "primary_metric": "visit_rate_30d", "expected_lift_abs": 0.02, "primary_angle": "reward_forward",
+   "kill_criteria": "Stop if cost per incremental visit stays far above what a returning diner is worth, or if the interval includes zero and the optimistic return is below threshold."}
+]}
